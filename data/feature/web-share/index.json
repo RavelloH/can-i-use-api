@@ -219,7 +219,7 @@
         "short_name": "FF",
         "browser": "Firefox",
         "type": "desktop",
-        "current_version": "160",
+        "current_version": "161",
         "current_status": "n",
         "current_global_usage": 0,
         "first_partial_version": null,
@@ -387,6 +387,7 @@
           "161": "n",
           "162": "n",
           "163": "n",
+          "164": "n",
           "3.5": "n",
           "3.6": "n"
         }
@@ -788,9 +789,9 @@
         "short_name": "iOS",
         "browser": "Safari on iOS",
         "type": "mobile",
-        "current_version": "27.0",
+        "current_version": "27.2",
         "current_status": "y",
-        "current_global_usage": 2.19,
+        "current_global_usage": 0.13,
         "first_partial_version": "12.2-12.5",
         "first_full_version": "12.2-12.5",
         "stats": {
@@ -874,7 +875,7 @@
         "short_name": "And.",
         "browser": "Android Browser",
         "type": "mobile",
-        "current_version": "157",
+        "current_version": "158",
         "current_status": "n #2",
         "current_global_usage": 0.02,
         "first_partial_version": null,
@@ -882,7 +883,7 @@
         "stats": {
           "3": "n",
           "4": "n",
-          "157": "n #2",
+          "158": "n #2",
           "2.1": "n",
           "2.2": "n",
           "2.3": "n",
@@ -935,13 +936,13 @@
         "short_name": "Chr/And.",
         "browser": "Chrome for Android",
         "type": "mobile",
-        "current_version": "157",
+        "current_version": "158",
         "current_status": "y",
         "current_global_usage": 44.02,
-        "first_partial_version": "157",
-        "first_full_version": "157",
+        "first_partial_version": "158",
+        "first_full_version": "158",
         "stats": {
-          "157": "y"
+          "158": "y"
         }
       },
       {
@@ -950,13 +951,13 @@
         "short_name": "FF/And.",
         "browser": "Firefox for Android",
         "type": "mobile",
-        "current_version": "160",
+        "current_version": "161",
         "current_status": "y",
         "current_global_usage": 0.38,
-        "first_partial_version": "160",
-        "first_full_version": "160",
+        "first_partial_version": "161",
+        "first_full_version": "161",
         "stats": {
-          "160": "y"
+          "161": "y"
         }
       },
       {
@@ -1082,6 +1083,6 @@
   },
   "source": {
     "repository": "https://github.com/Fyrd/caniuse.git",
-    "commit": "35b1416de3999ce658aaf7a1e10ebdc8e6aa11a8"
+    "commit": "6ddd8b7612fd59b60fdf8db06f7d49967512c3b0"
   }
 }

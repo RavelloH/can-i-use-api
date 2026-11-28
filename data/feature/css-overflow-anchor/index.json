@@ -88,12 +88,12 @@
     ]
   },
   "hot": {
-    "rank": 2,
-    "score": 95.52,
+    "rank": 3,
+    "score": 95.45,
     "signals": {
       "coverage_score": 41.99,
       "breadth_score": 25,
-      "freshness_score": 21.51,
+      "freshness_score": 21.44,
       "momentum_score": 7.02,
       "added_score": 0,
       "current_supported_browsers": 10
@@ -227,7 +227,7 @@
         "short_name": "FF",
         "browser": "Firefox",
         "type": "desktop",
-        "current_version": "160",
+        "current_version": "161",
         "current_status": "y",
         "current_global_usage": 0,
         "first_partial_version": "66",
@@ -395,6 +395,7 @@
           "161": "y",
           "162": "y",
           "163": "y",
+          "164": "y",
           "3.5": "n",
           "3.6": "n"
         }
@@ -796,9 +797,9 @@
         "short_name": "iOS",
         "browser": "Safari on iOS",
         "type": "mobile",
-        "current_version": "27.0",
+        "current_version": "27.2",
         "current_status": "y",
-        "current_global_usage": 2.19,
+        "current_global_usage": 0.13,
         "first_partial_version": "27.0",
         "first_full_version": "27.0",
         "stats": {
@@ -882,15 +883,15 @@
         "short_name": "And.",
         "browser": "Android Browser",
         "type": "mobile",
-        "current_version": "157",
+        "current_version": "158",
         "current_status": "y",
         "current_global_usage": 0.02,
-        "first_partial_version": "157",
-        "first_full_version": "157",
+        "first_partial_version": "158",
+        "first_full_version": "158",
         "stats": {
           "3": "n",
           "4": "n",
-          "157": "y",
+          "158": "y",
           "2.1": "n",
           "2.2": "n",
           "2.3": "n",
@@ -943,13 +944,13 @@
         "short_name": "Chr/And.",
         "browser": "Chrome for Android",
         "type": "mobile",
-        "current_version": "157",
+        "current_version": "158",
         "current_status": "y",
         "current_global_usage": 44.02,
-        "first_partial_version": "157",
-        "first_full_version": "157",
+        "first_partial_version": "158",
+        "first_full_version": "158",
         "stats": {
-          "157": "y"
+          "158": "y"
         }
       },
       {
@@ -958,13 +959,13 @@
         "short_name": "FF/And.",
         "browser": "Firefox for Android",
         "type": "mobile",
-        "current_version": "160",
+        "current_version": "161",
         "current_status": "y",
         "current_global_usage": 0.38,
-        "first_partial_version": "160",
-        "first_full_version": "160",
+        "first_partial_version": "161",
+        "first_full_version": "161",
         "stats": {
-          "160": "y"
+          "161": "y"
         }
       },
       {
@@ -1090,6 +1091,6 @@
   },
   "source": {
     "repository": "https://github.com/Fyrd/caniuse.git",
-    "commit": "35b1416de3999ce658aaf7a1e10ebdc8e6aa11a8"
+    "commit": "6ddd8b7612fd59b60fdf8db06f7d49967512c3b0"
   }
 }

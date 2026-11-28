@@ -1,5 +1,113 @@
 [
   {
+    "id": "css-if",
+    "title": "CSS if() function",
+    "type": "support",
+    "date": "2026-11-27T20:45:55-08:00",
+    "summary": "More Safari 27.3: CSS `attr()`, `if()`, `::marker` fully & unprefixed `user-select` (#7614)",
+    "usage": {
+      "fully_supported": 71.16,
+      "partially_supported": 0
+    },
+    "commit": {
+      "sha": "281bf13fda6991f7f845b5bbebafe1c91e6da0e7",
+      "url": "https://github.com/Fyrd/caniuse/commit/281bf13fda6991f7f845b5bbebafe1c91e6da0e7"
+    },
+    "improved_count": 2,
+    "changes": [
+      {
+        "browser": "safari",
+        "version": "27.3",
+        "from": "n",
+        "to": "y"
+      },
+      {
+        "browser": "safari",
+        "version": "TP",
+        "from": "n",
+        "to": "y"
+      }
+    ]
+  },
+  {
+    "id": "css-marker-pseudo",
+    "title": "CSS ::marker pseudo-element",
+    "type": "support",
+    "date": "2026-11-27T20:45:55-08:00",
+    "summary": "More Safari 27.3: CSS `attr()`, `if()`, `::marker` fully & unprefixed `user-select` (#7614)",
+    "usage": {
+      "fully_supported": 81.11,
+      "partially_supported": 16.12
+    },
+    "commit": {
+      "sha": "281bf13fda6991f7f845b5bbebafe1c91e6da0e7",
+      "url": "https://github.com/Fyrd/caniuse/commit/281bf13fda6991f7f845b5bbebafe1c91e6da0e7"
+    },
+    "improved_count": 2,
+    "changes": [
+      {
+        "browser": "safari",
+        "version": "27.3",
+        "from": "a #1",
+        "to": "y"
+      },
+      {
+        "browser": "safari",
+        "version": "TP",
+        "from": "a #1",
+        "to": "y"
+      }
+    ]
+  },
+  {
+    "id": "css3-attr",
+    "title": "CSS3 attr() function for all properties",
+    "type": "support",
+    "date": "2026-11-27T20:45:55-08:00",
+    "summary": "More Safari 27.3: CSS `attr()`, `if()`, `::marker` fully & unprefixed `user-select` (#7614)",
+    "usage": {
+      "fully_supported": 75.32,
+      "partially_supported": 0
+    },
+    "commit": {
+      "sha": "281bf13fda6991f7f845b5bbebafe1c91e6da0e7",
+      "url": "https://github.com/Fyrd/caniuse/commit/281bf13fda6991f7f845b5bbebafe1c91e6da0e7"
+    },
+    "improved_count": 1,
+    "changes": [
+      {
+        "browser": "safari",
+        "version": "27.3",
+        "from": "n",
+        "to": "y"
+      }
+    ]
+  },
+  {
+    "id": "temporal",
+    "title": "Temporal",
+    "type": "support",
+    "date": "2026-11-27T20:45:19-08:00",
+    "summary": "Safari 27.3 enables Temporal by default (#7612)",
+    "usage": {
+      "fully_supported": 72.14,
+      "partially_supported": 0
+    },
+    "commit": {
+      "sha": "5f8dcd0044ef693dd3a26dc1675f3304f761b693",
+      "url": "https://github.com/Fyrd/caniuse/commit/5f8dcd0044ef693dd3a26dc1675f3304f761b693"
+    },
+    "improved_count": 1,
+    "changes": [
+      {
+        "browser": "safari",
+        "version": "27.3",
+        "from": "n",
+        "to": "y"
+      }
+    ]
+  },
+  {
     "id": "jpegxl",
     "title": "JPEG XL (JXL) image format",
     "type": "support",
@@ -223,78 +331,6 @@
         "browser": "safari",
         "version": "26.1",
         "from": "a #1",
-        "to": "y"
-      }
-    ]
-  },
-  {
-    "id": "temporal",
-    "title": "Temporal",
-    "type": "support",
-    "date": "2026-08-18T23:07:16+02:00",
-    "summary": "Update temporal.json (#7561)",
-    "usage": {
-      "fully_supported": 72.14,
-      "partially_supported": 0
-    },
-    "commit": {
-      "sha": "90550899db27ae2dc941f07850e04e32ca48f363",
-      "url": "https://github.com/Fyrd/caniuse/commit/90550899db27ae2dc941f07850e04e32ca48f363"
-    },
-    "improved_count": 1,
-    "changes": [
-      {
-        "browser": "safari",
-        "version": "TP",
-        "from": "n d #2",
-        "to": "y"
-      }
-    ]
-  },
-  {
-    "id": "css-if",
-    "title": "CSS if() function",
-    "type": "support",
-    "date": "2026-08-06T09:16:01+01:00",
-    "summary": "Safari TP 249: CSS `if()` & Temporal (#7557)",
-    "usage": {
-      "fully_supported": 71.16,
-      "partially_supported": 0
-    },
-    "commit": {
-      "sha": "a166484e573d69b5808b4d6f99427e197b60745f",
-      "url": "https://github.com/Fyrd/caniuse/commit/a166484e573d69b5808b4d6f99427e197b60745f"
-    },
-    "improved_count": 1,
-    "changes": [
-      {
-        "browser": "safari",
-        "version": "TP",
-        "from": "n",
-        "to": "y"
-      }
-    ]
-  },
-  {
-    "id": "css3-attr",
-    "title": "CSS3 attr() function for all properties",
-    "type": "support",
-    "date": "2026-07-28T22:24:04-07:00",
-    "summary": "Update css3-attr.json (#7556)",
-    "usage": {
-      "fully_supported": 75.32,
-      "partially_supported": 0
-    },
-    "commit": {
-      "sha": "b4967d2cdb4c2e3ee7f37ffa4ff0e8eed577994c",
-      "url": "https://github.com/Fyrd/caniuse/commit/b4967d2cdb4c2e3ee7f37ffa4ff0e8eed577994c"
-    },
-    "improved_count": 1,
-    "changes": [
-      {
-        "browser": "firefox",
-        "version": "155",
-        "from": "n d #1",
         "to": "y"
       }
     ]
@@ -1267,36 +1303,6 @@
         "browser": "ios_saf",
         "version": "26.0",
         "from": "a #1",
-        "to": "y"
-      }
-    ]
-  },
-  {
-    "id": "cookie-store-api",
-    "title": "Cookie Store API",
-    "type": "support",
-    "date": "2025-04-19T10:07:38-07:00",
-    "summary": "Update cookie-store-api.json (#7309)",
-    "usage": {
-      "fully_supported": 94.71,
-      "partially_supported": 0
-    },
-    "commit": {
-      "sha": "3ea601059c103bd3a71e24498123c5e17f3cb3e1",
-      "url": "https://github.com/Fyrd/caniuse/commit/3ea601059c103bd3a71e24498123c5e17f3cb3e1"
-    },
-    "improved_count": 2,
-    "changes": [
-      {
-        "browser": "firefox",
-        "version": "139",
-        "from": "n d #2",
-        "to": "y"
-      },
-      {
-        "browser": "firefox",
-        "version": "140",
-        "from": "n d #2",
         "to": "y"
       }
     ]
