@@ -95,9 +95,9 @@
         "short_name": "Edge",
         "browser": "Edge",
         "type": "desktop",
-        "current_version": "157",
+        "current_version": "158",
         "current_status": "n",
-        "current_global_usage": 0,
+        "current_global_usage": 1.13,
         "first_partial_version": "12",
         "first_full_version": "12",
         "stats": {
@@ -185,7 +185,8 @@
           "154": "n",
           "155": "n",
           "156": "n",
-          "157": "n"
+          "157": "n",
+          "158": "n"
         }
       },
       {
@@ -196,7 +197,7 @@
         "type": "desktop",
         "current_version": "161",
         "current_status": "n",
-        "current_global_usage": 0,
+        "current_global_usage": 0.18,
         "first_partial_version": null,
         "first_full_version": null,
         "stats": {
@@ -375,7 +376,7 @@
         "type": "desktop",
         "current_version": "158",
         "current_status": "n",
-        "current_global_usage": 0,
+        "current_global_usage": 3.28,
         "first_partial_version": null,
         "first_full_version": null,
         "stats": {
@@ -546,7 +547,7 @@
         "type": "desktop",
         "current_version": "27.2",
         "current_status": "n",
-        "current_global_usage": 0.02,
+        "current_global_usage": 0.43,
         "first_partial_version": null,
         "first_full_version": null,
         "stats": {
@@ -620,7 +621,7 @@
         "type": "desktop",
         "current_version": "140",
         "current_status": "n",
-        "current_global_usage": 0,
+        "current_global_usage": 0.21,
         "first_partial_version": null,
         "first_full_version": null,
         "stats": {
@@ -766,7 +767,7 @@
         "type": "mobile",
         "current_version": "27.2",
         "current_status": "n",
-        "current_global_usage": 0.13,
+        "current_global_usage": 2.77,
         "first_partial_version": null,
         "first_full_version": null,
         "stats": {
@@ -823,7 +824,7 @@
           "26.3": "n",
           "26.4": "n",
           "26.5": "n",
-          "26.6": "n",
+          "26.6-26.7": "n",
           "27.0": "n",
           "27.1": "n",
           "27.2": "n"
@@ -892,7 +893,7 @@
         "type": "mobile",
         "current_version": "80",
         "current_status": "n",
-        "current_global_usage": 1.16,
+        "current_global_usage": 1.1,
         "first_partial_version": null,
         "first_full_version": null,
         "stats": {
@@ -913,7 +914,7 @@
         "type": "mobile",
         "current_version": "158",
         "current_status": "n",
-        "current_global_usage": 44.02,
+        "current_global_usage": 45.27,
         "first_partial_version": null,
         "first_full_version": null,
         "stats": {
@@ -928,7 +929,7 @@
         "type": "mobile",
         "current_version": "161",
         "current_status": "n",
-        "current_global_usage": 0.38,
+        "current_global_usage": 0.37,
         "first_partial_version": null,
         "first_full_version": null,
         "stats": {
@@ -959,7 +960,7 @@
         "type": "mobile",
         "current_version": "15.5",
         "current_status": "n",
-        "current_global_usage": 0.58,
+        "current_global_usage": 0.59,
         "first_partial_version": null,
         "first_full_version": null,
         "stats": {
@@ -974,7 +975,7 @@
         "type": "mobile",
         "current_version": "31",
         "current_status": "n",
-        "current_global_usage": 0.01,
+        "current_global_usage": 0.77,
         "first_partial_version": null,
         "first_full_version": null,
         "stats": {
@@ -1016,7 +1017,7 @@
         "type": "mobile",
         "current_version": "14.9",
         "current_status": "n",
-        "current_global_usage": 0.09,
+        "current_global_usage": 0.1,
         "first_partial_version": null,
         "first_full_version": null,
         "stats": {
@@ -1058,6 +1059,6 @@
   },
   "source": {
     "repository": "https://github.com/Fyrd/caniuse.git",
-    "commit": "6ddd8b7612fd59b60fdf8db06f7d49967512c3b0"
+    "commit": "c87214e1054b988fd8d46187d63b35db4e976ca4"
   }
 }

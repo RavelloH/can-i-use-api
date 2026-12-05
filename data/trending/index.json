@@ -6,7 +6,7 @@
     "date": "2026-11-27T20:45:55-08:00",
     "summary": "More Safari 27.3: CSS `attr()`, `if()`, `::marker` fully & unprefixed `user-select` (#7614)",
     "usage": {
-      "fully_supported": 71.16,
+      "fully_supported": 71.47,
       "partially_supported": 0
     },
     "commit": {
@@ -36,8 +36,8 @@
     "date": "2026-11-27T20:45:55-08:00",
     "summary": "More Safari 27.3: CSS `attr()`, `if()`, `::marker` fully & unprefixed `user-select` (#7614)",
     "usage": {
-      "fully_supported": 81.11,
-      "partially_supported": 16.12
+      "fully_supported": 81.16,
+      "partially_supported": 15.82
     },
     "commit": {
       "sha": "281bf13fda6991f7f845b5bbebafe1c91e6da0e7",
@@ -66,7 +66,7 @@
     "date": "2026-11-27T20:45:55-08:00",
     "summary": "More Safari 27.3: CSS `attr()`, `if()`, `::marker` fully & unprefixed `user-select` (#7614)",
     "usage": {
-      "fully_supported": 75.32,
+      "fully_supported": 75.7,
       "partially_supported": 0
     },
     "commit": {
@@ -90,7 +90,7 @@
     "date": "2026-11-27T20:45:19-08:00",
     "summary": "Safari 27.3 enables Temporal by default (#7612)",
     "usage": {
-      "fully_supported": 72.14,
+      "fully_supported": 72.13,
       "partially_supported": 0
     },
     "commit": {
@@ -114,8 +114,8 @@
     "date": "2026-11-05T22:11:48-08:00",
     "summary": "Update jpegxl.json (#7604)",
     "usage": {
-      "fully_supported": 53.99,
-      "partially_supported": 15.26
+      "fully_supported": 62.53,
+      "partially_supported": 15
     },
     "commit": {
       "sha": "abb9d2ea930013d79f9210ac80cbc27e3db03340",
@@ -138,7 +138,7 @@
     "date": "2026-10-20T22:41:27-07:00",
     "summary": "Mark overflow-anchor supported in Safari 27 and iOS 27 (#7593)",
     "usage": {
-      "fully_supported": 83.98,
+      "fully_supported": 86.86,
       "partially_supported": 0
     },
     "commit": {
@@ -192,7 +192,7 @@
     "date": "2026-10-12T20:08:48-07:00",
     "summary": "`wake-lock`: align caniuse and BCD (#7586)",
     "usage": {
-      "fully_supported": 96.35,
+      "fully_supported": 96.08,
       "partially_supported": 0
     },
     "commit": {
@@ -252,8 +252,8 @@
     "date": "2026-09-23T20:11:38-07:00",
     "summary": "Safari 17.4 fixed hanging punctuation bug, no longer \"partial\" (#7578)",
     "usage": {
-      "fully_supported": 15.04,
-      "partially_supported": 1.09
+      "fully_supported": 14.8,
+      "partially_supported": 1.04
     },
     "commit": {
       "sha": "6c17e4247f345649b7b32495419de61aa5d49b15",
@@ -342,7 +342,7 @@
     "date": "2026-07-15T19:19:52-07:00",
     "summary": "Update css-text-box-trim.json (#7549)",
     "usage": {
-      "fully_supported": 87.94,
+      "fully_supported": 88.1,
       "partially_supported": 0
     },
     "commit": {
@@ -372,7 +372,7 @@
     "date": "2026-06-28T12:40:28-07:00",
     "summary": "SharedWorker is supported by (Chrome for) Android 148+ (#7534)",
     "usage": {
-      "fully_supported": 93.26,
+      "fully_supported": 93.13,
       "partially_supported": 0
     },
     "commit": {
@@ -402,8 +402,8 @@
     "date": "2026-06-10T19:01:01-07:00",
     "summary": "Update picture-in-picture.json (#7530)",
     "usage": {
-      "fully_supported": 49.6,
-      "partially_supported": 45.14
+      "fully_supported": 48.27,
+      "partially_supported": 46.27
     },
     "commit": {
       "sha": "cbed7df32f20cd0919b1a1a12c4d655fc813f0b8",
@@ -432,8 +432,8 @@
     "date": "2026-06-10T19:00:32-07:00",
     "summary": "Update css-container-queries-style.json (#7529)",
     "usage": {
-      "fully_supported": 1.84,
-      "partially_supported": 91.3
+      "fully_supported": 1.88,
+      "partially_supported": 91.22
     },
     "commit": {
       "sha": "22de9e3b6a75f2700e28fbf36280e5c3a8de3ff4",
@@ -474,7 +474,7 @@
     "date": "2026-05-26T22:37:21-07:00",
     "summary": "Firefox 151 and above supports Web Serial (#7523)",
     "usage": {
-      "fully_supported": 76.38,
+      "fully_supported": 76.63,
       "partially_supported": 0
     },
     "commit": {
@@ -510,7 +510,7 @@
     "date": "2026-03-31T19:12:27-07:00",
     "summary": "Update loading-lazy-media.json (#7504)",
     "usage": {
-      "fully_supported": 67.7,
+      "fully_supported": 69.47,
       "partially_supported": 0
     },
     "commit": {
@@ -540,7 +540,7 @@
     "date": "2026-02-28T15:45:04-08:00",
     "summary": "link-icon-svg: update FF for Android support information (#7477)",
     "usage": {
-      "fully_supported": 92.55,
+      "fully_supported": 91.99,
       "partially_supported": 0
     },
     "commit": {
@@ -564,7 +564,7 @@
     "date": "2026-02-28T15:41:06-08:00",
     "summary": "Fixing error in webtransport.json (#7481)",
     "usage": {
-      "fully_supported": 92.37,
+      "fully_supported": 91.94,
       "partially_supported": 0
     },
     "commit": {
@@ -588,7 +588,7 @@
     "date": "2026-02-28T15:40:00-08:00",
     "summary": "Update customizable-select.json (#7485)",
     "usage": {
-      "fully_supported": 74.23,
+      "fully_supported": 77.43,
       "partially_supported": 0
     },
     "commit": {
@@ -612,7 +612,7 @@
     "date": "2026-02-21T19:52:38-08:00",
     "summary": "Grid Lanes is supported in Safari 26.4 (#7474)",
     "usage": {
-      "fully_supported": 11.3,
+      "fully_supported": 10.82,
       "partially_supported": 0
     },
     "commit": {
@@ -660,8 +660,8 @@
     "date": "2026-02-21T19:51:26-08:00",
     "summary": "min(), max(), & clamp() now supported for `sizes` in Safari 26.4 (#7476)",
     "usage": {
-      "fully_supported": 90.88,
-      "partially_supported": 6.51
+      "fully_supported": 90.53,
+      "partially_supported": 6.63
     },
     "commit": {
       "sha": "04bb071dfb46af809b8d905f6582d12bd85c6943",
@@ -684,8 +684,8 @@
     "date": "2026-02-05T22:16:47-08:00",
     "summary": "Update Zstandard support for Safari (#7466)",
     "usage": {
-      "fully_supported": 84.27,
-      "partially_supported": 2.18
+      "fully_supported": 83.99,
+      "partially_supported": 2.04
     },
     "commit": {
       "sha": "188bc05673b7c6bf83077982cbed0c2ec15df532",
@@ -708,8 +708,8 @@
     "date": "2026-02-01T21:40:11-08:00",
     "summary": "iOS Safari's `background-attachment: fixed` is partially implemented (#7465)",
     "usage": {
-      "fully_supported": 82.34,
-      "partially_supported": 15.18
+      "fully_supported": 82.33,
+      "partially_supported": 14.97
     },
     "commit": {
       "sha": "7e288ac0094d69aeb4c95e6b53fca6bdab3b6e11",
@@ -774,8 +774,8 @@
     "date": "2026-01-22T20:46:17-08:00",
     "summary": "Update css-text-indent.json (#7461)",
     "usage": {
-      "fully_supported": 87.71,
-      "partially_supported": 9.86
+      "fully_supported": 87.67,
+      "partially_supported": 9.67
     },
     "commit": {
       "sha": "333caf8fc73e074cd1988d3da4304b01bf4b50b3",
@@ -798,8 +798,8 @@
     "date": "2026-01-03T21:29:49-08:00",
     "summary": "Update css-scrollbar.json (#7447)",
     "usage": {
-      "fully_supported": 88.72,
-      "partially_supported": 5.73
+      "fully_supported": 88.27,
+      "partially_supported": 5.63
     },
     "commit": {
       "sha": "0296f64c0693f7e859080642bd21ae037b39a909",
@@ -846,7 +846,7 @@
     "date": "2025-12-18T20:08:44-08:00",
     "summary": "Update css-text-justify.json (#7438)",
     "usage": {
-      "fully_supported": 72.19,
+      "fully_supported": 72.5,
       "partially_supported": 0.17
     },
     "commit": {
@@ -876,8 +876,8 @@
     "date": "2025-12-02T22:08:47-08:00",
     "summary": "Update css-anchor-positioning.json (#7428)",
     "usage": {
-      "fully_supported": 2.75,
-      "partially_supported": 85.2
+      "fully_supported": 5.55,
+      "partially_supported": 82.2
     },
     "commit": {
       "sha": "1ec14a9a74c03eb38e4a371d48283e339eefe2dc",
@@ -906,8 +906,8 @@
     "date": "2025-11-05T18:55:31-08:00",
     "summary": "iOS 26 and later support <link rel=dns-prefetch> (#7414)",
     "usage": {
-      "fully_supported": 94.08,
-      "partially_supported": 0.46
+      "fully_supported": 93.47,
+      "partially_supported": 0.5
     },
     "commit": {
       "sha": "0ade790689bbd84a088a8eca0e18e1f112a00da9",
@@ -936,7 +936,7 @@
     "date": "2025-11-01T23:14:58-07:00",
     "summary": "Update css-cascade-scope.json (#7411)",
     "usage": {
-      "fully_supported": 93.23,
+      "fully_supported": 93.26,
       "partially_supported": 0
     },
     "commit": {
@@ -960,7 +960,7 @@
     "date": "2025-10-30T21:42:12-07:00",
     "summary": "Change values for keys 142, 143, and 144 (#7410)",
     "usage": {
-      "fully_supported": 85.42,
+      "fully_supported": 85.57,
       "partially_supported": 0
     },
     "commit": {
@@ -996,8 +996,8 @@
     "date": "2025-08-30T14:52:29-07:00",
     "summary": "Firefox is letting View Transitions ride the trains in 144 (#7374)",
     "usage": {
-      "fully_supported": 87.73,
-      "partially_supported": 1.87
+      "fully_supported": 87.79,
+      "partially_supported": 1.91
     },
     "commit": {
       "sha": "bb48b93521036cf40ea313f070f3ad345452843e",
@@ -1026,7 +1026,7 @@
     "date": "2025-08-30T14:52:29-07:00",
     "summary": "Firefox is letting View Transitions ride the trains in 144 (#7374)",
     "usage": {
-      "fully_supported": 93.17,
+      "fully_supported": 93.12,
       "partially_supported": 0
     },
     "commit": {
@@ -1056,7 +1056,7 @@
     "date": "2025-08-24T17:00:40-07:00",
     "summary": "Update input-file-directory.json (#7369)",
     "usage": {
-      "fully_supported": 92.55,
+      "fully_supported": 92.29,
       "partially_supported": 0
     },
     "commit": {
@@ -1110,8 +1110,8 @@
     "date": "2025-08-10T19:16:21-07:00",
     "summary": "samsung browser: drop http/3 support based on real world data + device testing (#7355)",
     "usage": {
-      "fully_supported": 94.96,
-      "partially_supported": 0.3
+      "fully_supported": 94.77,
+      "partially_supported": 0.28
     },
     "commit": {
       "sha": "29718f9f315e91b808bfe2f060d3270a69880527",
@@ -1134,8 +1134,8 @@
     "date": "2025-07-28T20:39:42-07:00",
     "summary": "Align createImageBitmap with web-features (#7348)",
     "usage": {
-      "fully_supported": 96.49,
-      "partially_supported": 0.79
+      "fully_supported": 96.3,
+      "partially_supported": 0.77
     },
     "commit": {
       "sha": "61a25039174b0b9c434eda855346dca02f5dbca7",
@@ -1224,8 +1224,8 @@
     "date": "2025-06-19T18:55:25-07:00",
     "summary": "Firefox 141 ships WebGPU on Windows (#7338)",
     "usage": {
-      "fully_supported": 86.83,
-      "partially_supported": 3.32
+      "fully_supported": 86.54,
+      "partially_supported": 3.25
     },
     "commit": {
       "sha": "1d7ba925cde013103e28f530ba9d2ce88a68b749",
@@ -1254,7 +1254,7 @@
     "date": "2025-06-12T21:24:51-07:00",
     "summary": "Safari 26: SVG favicons, WebGPU, Anchor Positioning, Trusted Types & WebCodecs (#7332)",
     "usage": {
-      "fully_supported": 92.51,
+      "fully_supported": 92.07,
       "partially_supported": 0
     },
     "commit": {
@@ -1284,8 +1284,8 @@
     "date": "2025-06-12T21:24:51-07:00",
     "summary": "Safari 26: SVG favicons, WebGPU, Anchor Positioning, Trusted Types & WebCodecs (#7332)",
     "usage": {
-      "fully_supported": 92.27,
-      "partially_supported": 3.65
+      "fully_supported": 91.69,
+      "partially_supported": 3.97
     },
     "commit": {
       "sha": "70efdadc29e483a4c156e52d43a5e462f6a76598",

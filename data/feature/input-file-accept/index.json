@@ -31,15 +31,15 @@
   "parent": null,
   "chrome_id": null,
   "usage": {
-    "fully_supported": 36.14,
-    "partially_supported": 59.29
+    "fully_supported": 34.92,
+    "partially_supported": 60.32
   },
   "latest_event": null,
   "hot": {
     "rank": 472,
-    "score": 46.96,
+    "score": 46.51,
     "signals": {
-      "coverage_score": 26.96,
+      "coverage_score": 26.51,
       "breadth_score": 20,
       "freshness_score": 0,
       "momentum_score": 0,
@@ -76,9 +76,9 @@
         "short_name": "Edge",
         "browser": "Edge",
         "type": "desktop",
-        "current_version": "157",
+        "current_version": "158",
         "current_status": "y",
-        "current_global_usage": 0,
+        "current_global_usage": 1.13,
         "first_partial_version": "79",
         "first_full_version": "79",
         "stats": {
@@ -166,7 +166,8 @@
           "154": "y",
           "155": "y",
           "156": "y",
-          "157": "y"
+          "157": "y",
+          "158": "y"
         }
       },
       {
@@ -177,7 +178,7 @@
         "type": "desktop",
         "current_version": "161",
         "current_status": "y",
-        "current_global_usage": 0,
+        "current_global_usage": 0.18,
         "first_partial_version": "4",
         "first_full_version": "37",
         "stats": {
@@ -356,7 +357,7 @@
         "type": "desktop",
         "current_version": "158",
         "current_status": "y",
-        "current_global_usage": 0,
+        "current_global_usage": 3.28,
         "first_partial_version": "9",
         "first_full_version": "26",
         "stats": {
@@ -527,7 +528,7 @@
         "type": "desktop",
         "current_version": "27.2",
         "current_status": "y",
-        "current_global_usage": 0.02,
+        "current_global_usage": 0.43,
         "first_partial_version": "6",
         "first_full_version": "12",
         "stats": {
@@ -601,7 +602,7 @@
         "type": "desktop",
         "current_version": "140",
         "current_status": "y",
-        "current_global_usage": 0,
+        "current_global_usage": 0.21,
         "first_partial_version": "15",
         "first_full_version": "15",
         "stats": {
@@ -747,7 +748,7 @@
         "type": "mobile",
         "current_version": "27.2",
         "current_status": "a #1",
-        "current_global_usage": 0.13,
+        "current_global_usage": 2.77,
         "first_partial_version": "8",
         "first_full_version": null,
         "stats": {
@@ -804,7 +805,7 @@
           "26.3": "a #1",
           "26.4": "a #1",
           "26.5": "a #1",
-          "26.6": "a #1",
+          "26.6-26.7": "a #1",
           "27.0": "a #1",
           "27.1": "a #1",
           "27.2": "a #1"
@@ -873,7 +874,7 @@
         "type": "mobile",
         "current_version": "80",
         "current_status": "n #3",
-        "current_global_usage": 1.16,
+        "current_global_usage": 1.1,
         "first_partial_version": null,
         "first_full_version": null,
         "stats": {
@@ -894,7 +895,7 @@
         "type": "mobile",
         "current_version": "158",
         "current_status": "a #2",
-        "current_global_usage": 44.02,
+        "current_global_usage": 45.27,
         "first_partial_version": "158",
         "first_full_version": null,
         "stats": {
@@ -909,7 +910,7 @@
         "type": "mobile",
         "current_version": "161",
         "current_status": "n",
-        "current_global_usage": 0.38,
+        "current_global_usage": 0.37,
         "first_partial_version": null,
         "first_full_version": null,
         "stats": {
@@ -940,7 +941,7 @@
         "type": "mobile",
         "current_version": "15.5",
         "current_status": "n",
-        "current_global_usage": 0.58,
+        "current_global_usage": 0.59,
         "first_partial_version": null,
         "first_full_version": null,
         "stats": {
@@ -955,7 +956,7 @@
         "type": "mobile",
         "current_version": "31",
         "current_status": "a #2",
-        "current_global_usage": 0.01,
+        "current_global_usage": 0.77,
         "first_partial_version": "4",
         "first_full_version": null,
         "stats": {
@@ -997,7 +998,7 @@
         "type": "mobile",
         "current_version": "14.9",
         "current_status": "a #2",
-        "current_global_usage": 0.09,
+        "current_global_usage": 0.1,
         "first_partial_version": "14.9",
         "first_full_version": null,
         "stats": {
@@ -1039,6 +1040,6 @@
   },
   "source": {
     "repository": "https://github.com/Fyrd/caniuse.git",
-    "commit": "6ddd8b7612fd59b60fdf8db06f7d49967512c3b0"
+    "commit": "c87214e1054b988fd8d46187d63b35db4e976ca4"
   }
 }

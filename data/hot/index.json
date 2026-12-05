@@ -3,17 +3,17 @@
     "rank": 1,
     "id": "wake-lock",
     "title": "Screen Wake Lock API",
-    "score": 101.19,
+    "score": 100.97,
     "usage": {
-      "fully_supported": 96.35,
+      "fully_supported": 96.08,
       "partially_supported": 0
     },
     "latest_event_type": "support",
     "latest_event_at": "2026-10-12T20:08:48-07:00",
     "signals": {
-      "coverage_score": 48.17,
+      "coverage_score": 48.04,
       "breadth_score": 25,
-      "freshness_score": 20.52,
+      "freshness_score": 20.43,
       "momentum_score": 7.5,
       "added_score": 0,
       "current_supported_browsers": 10
@@ -21,40 +21,40 @@
   },
   {
     "rank": 2,
-    "id": "css-marker-pseudo",
-    "title": "CSS ::marker pseudo-element",
-    "score": 95.53,
+    "id": "css-overflow-anchor",
+    "title": "CSS overflow-anchor (Scroll Anchoring)",
+    "score": 96.43,
     "usage": {
-      "fully_supported": 81.11,
-      "partially_supported": 16.12
+      "fully_supported": 86.86,
+      "partially_supported": 0
     },
     "latest_event_type": "support",
-    "latest_event_at": "2026-11-27T20:45:55-08:00",
+    "latest_event_at": "2026-10-20T22:41:27-07:00",
     "signals": {
-      "coverage_score": 42.97,
+      "coverage_score": 43.43,
       "breadth_score": 25,
-      "freshness_score": 23.6,
-      "momentum_score": 3.96,
+      "freshness_score": 20.98,
+      "momentum_score": 7.02,
       "added_score": 0,
       "current_supported_browsers": 10
     }
   },
   {
     "rank": 3,
-    "id": "css-overflow-anchor",
-    "title": "CSS overflow-anchor (Scroll Anchoring)",
-    "score": 95.08,
+    "id": "css-marker-pseudo",
+    "title": "CSS ::marker pseudo-element",
+    "score": 95.42,
     "usage": {
-      "fully_supported": 83.98,
-      "partially_supported": 0
+      "fully_supported": 81.16,
+      "partially_supported": 15.82
     },
     "latest_event_type": "support",
-    "latest_event_at": "2026-10-20T22:41:27-07:00",
+    "latest_event_at": "2026-11-27T20:45:55-08:00",
     "signals": {
-      "coverage_score": 41.99,
+      "coverage_score": 42.95,
       "breadth_score": 25,
-      "freshness_score": 21.07,
-      "momentum_score": 7.02,
+      "freshness_score": 23.51,
+      "momentum_score": 3.96,
       "added_score": 0,
       "current_supported_browsers": 10
     }
@@ -63,17 +63,17 @@
     "rank": 4,
     "id": "sharedworkers",
     "title": "Shared Web Workers",
-    "score": 86.53,
+    "score": 86.37,
     "usage": {
-      "fully_supported": 93.26,
+      "fully_supported": 93.13,
       "partially_supported": 0
     },
     "latest_event_type": "support",
     "latest_event_at": "2026-06-28T12:40:28-07:00",
     "signals": {
-      "coverage_score": 46.63,
+      "coverage_score": 46.56,
       "breadth_score": 22.5,
-      "freshness_score": 13.44,
+      "freshness_score": 13.35,
       "momentum_score": 3.96,
       "added_score": 0,
       "current_supported_browsers": 9
@@ -83,17 +83,17 @@
     "rank": 5,
     "id": "css-text-box-trim",
     "title": "CSS Text Box",
-    "score": 85.02,
+    "score": 85.01,
     "usage": {
-      "fully_supported": 87.94,
+      "fully_supported": 88.1,
       "partially_supported": 0
     },
     "latest_event_type": "support",
     "latest_event_at": "2026-07-15T19:19:52-07:00",
     "signals": {
-      "coverage_score": 43.97,
+      "coverage_score": 44.05,
       "breadth_score": 22.5,
-      "freshness_score": 14.59,
+      "freshness_score": 14.5,
       "momentum_score": 3.96,
       "added_score": 0,
       "current_supported_browsers": 9
@@ -103,17 +103,17 @@
     "rank": 6,
     "id": "css3-attr",
     "title": "CSS3 attr() function for all properties",
-    "score": 83.76,
+    "score": 83.86,
     "usage": {
-      "fully_supported": 75.32,
+      "fully_supported": 75.7,
       "partially_supported": 0
     },
     "latest_event_type": "support",
     "latest_event_at": "2026-11-27T20:45:55-08:00",
     "signals": {
-      "coverage_score": 37.66,
+      "coverage_score": 37.85,
       "breadth_score": 20,
-      "freshness_score": 23.6,
+      "freshness_score": 23.51,
       "momentum_score": 2.5,
       "added_score": 0,
       "current_supported_browsers": 8
@@ -123,15 +123,15 @@
     "rank": 7,
     "id": "createimagebitmap",
     "title": "createImageBitmap",
-    "score": 81.36,
+    "score": 81.27,
     "usage": {
-      "fully_supported": 96.49,
-      "partially_supported": 0.79
+      "fully_supported": 96.3,
+      "partially_supported": 0.77
     },
     "latest_event_type": "support",
     "latest_event_at": "2025-07-28T20:39:42-07:00",
     "signals": {
-      "coverage_score": 48.36,
+      "coverage_score": 48.27,
       "breadth_score": 25,
       "freshness_score": 0,
       "momentum_score": 8,
@@ -143,17 +143,17 @@
     "rank": 8,
     "id": "temporal",
     "title": "Temporal",
-    "score": 79.67,
+    "score": 79.57,
     "usage": {
-      "fully_supported": 72.14,
+      "fully_supported": 72.13,
       "partially_supported": 0
     },
     "latest_event_type": "support",
     "latest_event_at": "2026-11-27T20:45:19-08:00",
     "signals": {
-      "coverage_score": 36.07,
+      "coverage_score": 36.06,
       "breadth_score": 17.5,
-      "freshness_score": 23.6,
+      "freshness_score": 23.51,
       "momentum_score": 2.5,
       "added_score": 0,
       "current_supported_browsers": 7
@@ -163,17 +163,17 @@
     "rank": 9,
     "id": "webtransport",
     "title": "WebTransport",
-    "score": 79.14,
+    "score": 78.83,
     "usage": {
-      "fully_supported": 92.37,
+      "fully_supported": 91.94,
       "partially_supported": 0
     },
     "latest_event_type": "support",
     "latest_event_at": "2026-02-28T15:41:06-08:00",
     "signals": {
-      "coverage_score": 46.19,
+      "coverage_score": 45.97,
       "breadth_score": 25,
-      "freshness_score": 5.45,
+      "freshness_score": 5.36,
       "momentum_score": 2.5,
       "added_score": 0,
       "current_supported_browsers": 10
@@ -183,17 +183,17 @@
     "rank": 10,
     "id": "srcset",
     "title": "Srcset and sizes attributes",
-    "score": 78.91,
+    "score": 78.66,
     "usage": {
-      "fully_supported": 90.88,
-      "partially_supported": 6.51
+      "fully_supported": 90.53,
+      "partially_supported": 6.63
     },
     "latest_event_type": "support",
     "latest_event_at": "2026-02-21T19:51:26-08:00",
     "signals": {
-      "coverage_score": 46.42,
+      "coverage_score": 46.26,
       "breadth_score": 25,
-      "freshness_score": 4.99,
+      "freshness_score": 4.9,
       "momentum_score": 2.5,
       "added_score": 0,
       "current_supported_browsers": 10
@@ -203,17 +203,17 @@
     "rank": 11,
     "id": "css-scrollbar",
     "title": "CSS scrollbar styling",
-    "score": 78.41,
+    "score": 78.08,
     "usage": {
-      "fully_supported": 88.72,
-      "partially_supported": 5.73
+      "fully_supported": 88.27,
+      "partially_supported": 5.63
     },
     "latest_event_type": "support",
     "latest_event_at": "2026-01-03T21:29:49-08:00",
     "signals": {
-      "coverage_score": 45.22,
+      "coverage_score": 44.98,
       "breadth_score": 25,
-      "freshness_score": 1.73,
+      "freshness_score": 1.64,
       "momentum_score": 6.46,
       "added_score": 0,
       "current_supported_browsers": 10
@@ -221,77 +221,117 @@
   },
   {
     "rank": 12,
+    "id": "jpegxl",
+    "title": "JPEG XL (JXL) image format",
+    "score": 78.06,
+    "usage": {
+      "fully_supported": 62.53,
+      "partially_supported": 15
+    },
+    "latest_event_type": "support",
+    "latest_event_at": "2026-11-05T22:11:48-08:00",
+    "signals": {
+      "coverage_score": 33.52,
+      "breadth_score": 20,
+      "freshness_score": 22.04,
+      "momentum_score": 2.5,
+      "added_score": 0,
+      "current_supported_browsers": 8
+    }
+  },
+  {
+    "rank": 13,
     "id": "background-attachment",
     "title": "CSS background-attachment",
-    "score": 77.54,
+    "score": 77.41,
     "usage": {
-      "fully_supported": 82.34,
-      "partially_supported": 15.18
+      "fully_supported": 82.33,
+      "partially_supported": 14.97
     },
     "latest_event_type": "support",
     "latest_event_at": "2026-02-01T21:40:11-08:00",
     "signals": {
-      "coverage_score": 43.45,
+      "coverage_score": 43.41,
       "breadth_score": 22.5,
-      "freshness_score": 3.67,
+      "freshness_score": 3.58,
       "momentum_score": 7.92,
       "added_score": 0,
       "current_supported_browsers": 9
     }
   },
   {
-    "rank": 13,
+    "rank": 14,
     "id": "link-icon-svg",
     "title": "SVG favicons",
-    "score": 76.72,
+    "score": 76.35,
     "usage": {
-      "fully_supported": 92.55,
+      "fully_supported": 91.99,
       "partially_supported": 0
     },
     "latest_event_type": "support",
     "latest_event_at": "2026-02-28T15:45:04-08:00",
     "signals": {
-      "coverage_score": 46.27,
+      "coverage_score": 45.99,
       "breadth_score": 22.5,
-      "freshness_score": 5.45,
+      "freshness_score": 5.36,
       "momentum_score": 2.5,
       "added_score": 0,
       "current_supported_browsers": 9
     }
   },
   {
-    "rank": 14,
+    "rank": 15,
+    "id": "css-if",
+    "title": "CSS if() function",
+    "score": 75.7,
+    "usage": {
+      "fully_supported": 71.47,
+      "partially_supported": 0
+    },
+    "latest_event_type": "support",
+    "latest_event_at": "2026-11-27T20:45:55-08:00",
+    "signals": {
+      "coverage_score": 35.73,
+      "breadth_score": 12.5,
+      "freshness_score": 23.51,
+      "momentum_score": 3.96,
+      "added_score": 0,
+      "current_supported_browsers": 5
+    }
+  },
+  {
+    "rank": 16,
     "id": "css-text-indent",
     "title": "CSS text-indent",
-    "score": 75.83,
+    "score": 75.7,
     "usage": {
-      "fully_supported": 87.71,
-      "partially_supported": 9.86
+      "fully_supported": 87.67,
+      "partially_supported": 9.67
     },
     "latest_event_type": "support",
     "latest_event_at": "2026-01-22T20:46:17-08:00",
     "signals": {
-      "coverage_score": 45.33,
+      "coverage_score": 45.29,
       "breadth_score": 25,
-      "freshness_score": 3,
+      "freshness_score": 2.91,
       "momentum_score": 2.5,
       "added_score": 0,
       "current_supported_browsers": 10
     }
   },
   {
-    "rank": 15,
+    "rank": 17,
     "id": "input-file-directory",
     "title": "Directory selection from file input",
-    "score": 75.79,
+    "score": 75.67,
     "usage": {
-      "fully_supported": 92.55,
+      "fully_supported": 92.29,
       "partially_supported": 0
     },
     "latest_event_type": "support",
     "latest_event_at": "2025-08-24T17:00:40-07:00",
     "signals": {
-      "coverage_score": 46.27,
+      "coverage_score": 46.15,
       "breadth_score": 22.5,
       "freshness_score": 0,
       "momentum_score": 7.02,
@@ -300,58 +340,18 @@
     }
   },
   {
-    "rank": 16,
-    "id": "css-if",
-    "title": "CSS if() function",
-    "score": 75.64,
-    "usage": {
-      "fully_supported": 71.16,
-      "partially_supported": 0
-    },
-    "latest_event_type": "support",
-    "latest_event_at": "2026-11-27T20:45:55-08:00",
-    "signals": {
-      "coverage_score": 35.58,
-      "breadth_score": 12.5,
-      "freshness_score": 23.6,
-      "momentum_score": 3.96,
-      "added_score": 0,
-      "current_supported_browsers": 5
-    }
-  },
-  {
-    "rank": 17,
+    "rank": 18,
     "id": "view-transitions",
     "title": "View Transitions API (single-document)",
-    "score": 75.55,
+    "score": 75.52,
     "usage": {
-      "fully_supported": 93.17,
+      "fully_supported": 93.12,
       "partially_supported": 0
     },
     "latest_event_type": "support",
     "latest_event_at": "2025-08-30T14:52:29-07:00",
     "signals": {
-      "coverage_score": 46.59,
-      "breadth_score": 25,
-      "freshness_score": 0,
-      "momentum_score": 3.96,
-      "added_score": 0,
-      "current_supported_browsers": 10
-    }
-  },
-  {
-    "rank": 18,
-    "id": "trusted-types",
-    "title": "Trusted Types for DOM manipulation",
-    "score": 75.22,
-    "usage": {
-      "fully_supported": 92.51,
-      "partially_supported": 0
-    },
-    "latest_event_type": "support",
-    "latest_event_at": "2025-06-12T21:24:51-07:00",
-    "signals": {
-      "coverage_score": 46.26,
+      "coverage_score": 46.56,
       "breadth_score": 25,
       "freshness_score": 0,
       "momentum_score": 3.96,
@@ -361,17 +361,37 @@
   },
   {
     "rank": 19,
+    "id": "trusted-types",
+    "title": "Trusted Types for DOM manipulation",
+    "score": 74.99,
+    "usage": {
+      "fully_supported": 92.07,
+      "partially_supported": 0
+    },
+    "latest_event_type": "support",
+    "latest_event_at": "2025-06-12T21:24:51-07:00",
+    "signals": {
+      "coverage_score": 46.03,
+      "breadth_score": 25,
+      "freshness_score": 0,
+      "momentum_score": 3.96,
+      "added_score": 0,
+      "current_supported_browsers": 10
+    }
+  },
+  {
+    "rank": 20,
     "id": "css-cascade-scope",
     "title": "Scoped Styles: the @scope rule",
-    "score": 74.12,
+    "score": 74.13,
     "usage": {
-      "fully_supported": 93.23,
+      "fully_supported": 93.26,
       "partially_supported": 0
     },
     "latest_event_type": "support",
     "latest_event_at": "2025-11-01T23:14:58-07:00",
     "signals": {
-      "coverage_score": 46.62,
+      "coverage_score": 46.63,
       "breadth_score": 25,
       "freshness_score": 0,
       "momentum_score": 2.5,
@@ -380,38 +400,18 @@
     }
   },
   {
-    "rank": 20,
-    "id": "jpegxl",
-    "title": "JPEG XL (JXL) image format",
-    "score": 73.91,
-    "usage": {
-      "fully_supported": 53.99,
-      "partially_supported": 15.26
-    },
-    "latest_event_type": "support",
-    "latest_event_at": "2026-11-05T22:11:48-08:00",
-    "signals": {
-      "coverage_score": 29.28,
-      "breadth_score": 20,
-      "freshness_score": 22.13,
-      "momentum_score": 2.5,
-      "added_score": 0,
-      "current_supported_browsers": 8
-    }
-  },
-  {
     "rank": 21,
-    "id": "comparedocumentposition",
-    "title": "Node.compareDocumentPosition()",
-    "score": 73.79,
+    "id": "addeventlistener",
+    "title": "EventTarget.addEventListener()",
+    "score": 73.67,
     "usage": {
-      "fully_supported": 97.57,
-      "partially_supported": 0.01
+      "fully_supported": 97.34,
+      "partially_supported": 0
     },
     "latest_event_type": null,
     "latest_event_at": null,
     "signals": {
-      "coverage_score": 48.79,
+      "coverage_score": 48.67,
       "breadth_score": 25,
       "freshness_score": 0,
       "momentum_score": 0,
@@ -421,17 +421,17 @@
   },
   {
     "rank": 22,
-    "id": "es5",
-    "title": "ECMAScript 5",
-    "score": 73.79,
+    "id": "atob-btoa",
+    "title": "Base64 encoding and decoding",
+    "score": 73.67,
     "usage": {
-      "fully_supported": 97.57,
-      "partially_supported": 0.01
+      "fully_supported": 97.34,
+      "partially_supported": 0
     },
     "latest_event_type": null,
     "latest_event_at": null,
     "signals": {
-      "coverage_score": 48.79,
+      "coverage_score": 48.67,
       "breadth_score": 25,
       "freshness_score": 0,
       "momentum_score": 0,
@@ -441,17 +441,17 @@
   },
   {
     "rank": 23,
-    "id": "svg-img",
-    "title": "SVG in HTML img element",
-    "score": 73.79,
+    "id": "background-position-x-y",
+    "title": "background-position-x & background-position-y",
+    "score": 73.67,
     "usage": {
-      "fully_supported": 97.57,
-      "partially_supported": 0.01
+      "fully_supported": 97.34,
+      "partially_supported": 0
     },
     "latest_event_type": null,
     "latest_event_at": null,
     "signals": {
-      "coverage_score": 48.79,
+      "coverage_score": 48.67,
       "breadth_score": 25,
       "freshness_score": 0,
       "momentum_score": 0,
@@ -461,17 +461,17 @@
   },
   {
     "rank": 24,
-    "id": "addeventlistener",
-    "title": "EventTarget.addEventListener()",
-    "score": 73.78,
+    "id": "border-radius",
+    "title": "CSS3 Border-radius (rounded corners)",
+    "score": 73.67,
     "usage": {
-      "fully_supported": 97.57,
+      "fully_supported": 97.34,
       "partially_supported": 0
     },
     "latest_event_type": null,
     "latest_event_at": null,
     "signals": {
-      "coverage_score": 48.78,
+      "coverage_score": 48.67,
       "breadth_score": 25,
       "freshness_score": 0,
       "momentum_score": 0,
@@ -481,17 +481,17 @@
   },
   {
     "rank": 25,
-    "id": "atob-btoa",
-    "title": "Base64 encoding and decoding",
-    "score": 73.78,
+    "id": "canvas",
+    "title": "Canvas (basic support)",
+    "score": 73.67,
     "usage": {
-      "fully_supported": 97.57,
+      "fully_supported": 97.34,
       "partially_supported": 0
     },
     "latest_event_type": null,
     "latest_event_at": null,
     "signals": {
-      "coverage_score": 48.78,
+      "coverage_score": 48.67,
       "breadth_score": 25,
       "freshness_score": 0,
       "momentum_score": 0,
@@ -501,17 +501,17 @@
   },
   {
     "rank": 26,
-    "id": "background-img-opts",
-    "title": "CSS3 Background-image options",
-    "score": 73.78,
+    "id": "canvas-text",
+    "title": "Text API for Canvas",
+    "score": 73.67,
     "usage": {
-      "fully_supported": 97.57,
+      "fully_supported": 97.34,
       "partially_supported": 0
     },
     "latest_event_type": null,
     "latest_event_at": null,
     "signals": {
-      "coverage_score": 48.78,
+      "coverage_score": 48.67,
       "breadth_score": 25,
       "freshness_score": 0,
       "momentum_score": 0,
@@ -521,17 +521,17 @@
   },
   {
     "rank": 27,
-    "id": "background-position-x-y",
-    "title": "background-position-x & background-position-y",
-    "score": 73.78,
+    "id": "comparedocumentposition",
+    "title": "Node.compareDocumentPosition()",
+    "score": 73.67,
     "usage": {
-      "fully_supported": 97.57,
-      "partially_supported": 0
+      "fully_supported": 97.33,
+      "partially_supported": 0.01
     },
     "latest_event_type": null,
     "latest_event_at": null,
     "signals": {
-      "coverage_score": 48.78,
+      "coverage_score": 48.67,
       "breadth_score": 25,
       "freshness_score": 0,
       "momentum_score": 0,
@@ -541,17 +541,17 @@
   },
   {
     "rank": 28,
-    "id": "background-repeat-round-space",
-    "title": "CSS background-repeat round and space",
-    "score": 73.78,
+    "id": "console-time",
+    "title": "console.time and console.timeEnd",
+    "score": 73.67,
     "usage": {
-      "fully_supported": 97.57,
+      "fully_supported": 97.34,
       "partially_supported": 0
     },
     "latest_event_type": null,
     "latest_event_at": null,
     "signals": {
-      "coverage_score": 48.78,
+      "coverage_score": 48.67,
       "breadth_score": 25,
       "freshness_score": 0,
       "momentum_score": 0,
@@ -561,17 +561,17 @@
   },
   {
     "rank": 29,
-    "id": "blobbuilder",
-    "title": "Blob constructing",
-    "score": 73.78,
+    "id": "contenteditable",
+    "title": "contenteditable attribute (basic support)",
+    "score": 73.67,
     "usage": {
-      "fully_supported": 97.57,
+      "fully_supported": 97.34,
       "partially_supported": 0
     },
     "latest_event_type": null,
     "latest_event_at": null,
     "signals": {
-      "coverage_score": 48.78,
+      "coverage_score": 48.67,
       "breadth_score": 25,
       "freshness_score": 0,
       "momentum_score": 0,
@@ -581,17 +581,17 @@
   },
   {
     "rank": 30,
-    "id": "bloburls",
-    "title": "Blob URLs",
-    "score": 73.78,
+    "id": "css-boxshadow",
+    "title": "CSS3 Box-shadow",
+    "score": 73.67,
     "usage": {
-      "fully_supported": 97.57,
+      "fully_supported": 97.34,
       "partially_supported": 0
     },
     "latest_event_type": null,
     "latest_event_at": null,
     "signals": {
-      "coverage_score": 48.78,
+      "coverage_score": 48.67,
       "breadth_score": 25,
       "freshness_score": 0,
       "momentum_score": 0,
@@ -601,17 +601,17 @@
   },
   {
     "rank": 31,
-    "id": "border-image",
-    "title": "CSS3 Border images",
-    "score": 73.78,
+    "id": "css-counters",
+    "title": "CSS Counters",
+    "score": 73.67,
     "usage": {
-      "fully_supported": 97.55,
-      "partially_supported": 0.02
+      "fully_supported": 97.34,
+      "partially_supported": 0
     },
     "latest_event_type": null,
     "latest_event_at": null,
     "signals": {
-      "coverage_score": 48.78,
+      "coverage_score": 48.67,
       "breadth_score": 25,
       "freshness_score": 0,
       "momentum_score": 0,
@@ -621,17 +621,17 @@
   },
   {
     "rank": 32,
-    "id": "border-radius",
-    "title": "CSS3 Border-radius (rounded corners)",
-    "score": 73.78,
+    "id": "css-first-letter",
+    "title": "::first-letter CSS pseudo-element selector",
+    "score": 73.67,
     "usage": {
-      "fully_supported": 97.57,
+      "fully_supported": 97.34,
       "partially_supported": 0
     },
     "latest_event_type": null,
     "latest_event_at": null,
     "signals": {
-      "coverage_score": 48.78,
+      "coverage_score": 48.67,
       "breadth_score": 25,
       "freshness_score": 0,
       "momentum_score": 0,
@@ -641,17 +641,17 @@
   },
   {
     "rank": 33,
-    "id": "canvas",
-    "title": "Canvas (basic support)",
-    "score": 73.78,
+    "id": "css-first-line",
+    "title": "CSS first-line pseudo-element",
+    "score": 73.67,
     "usage": {
-      "fully_supported": 97.57,
+      "fully_supported": 97.34,
       "partially_supported": 0
     },
     "latest_event_type": null,
     "latest_event_at": null,
     "signals": {
-      "coverage_score": 48.78,
+      "coverage_score": 48.67,
       "breadth_score": 25,
       "freshness_score": 0,
       "momentum_score": 0,
@@ -661,17 +661,17 @@
   },
   {
     "rank": 34,
-    "id": "canvas-text",
-    "title": "Text API for Canvas",
-    "score": 73.78,
+    "id": "css-fixed",
+    "title": "CSS position:fixed",
+    "score": 73.67,
     "usage": {
-      "fully_supported": 97.57,
-      "partially_supported": 0
+      "fully_supported": 97.33,
+      "partially_supported": 0.01
     },
     "latest_event_type": null,
     "latest_event_at": null,
     "signals": {
-      "coverage_score": 48.78,
+      "coverage_score": 48.67,
       "breadth_score": 25,
       "freshness_score": 0,
       "momentum_score": 0,
@@ -681,17 +681,17 @@
   },
   {
     "rank": 35,
-    "id": "channel-messaging",
-    "title": "Channel messaging",
-    "score": 73.78,
+    "id": "css-gencontent",
+    "title": "CSS Generated content for pseudo-elements",
+    "score": 73.67,
     "usage": {
-      "fully_supported": 97.57,
+      "fully_supported": 97.34,
       "partially_supported": 0
     },
     "latest_event_type": null,
     "latest_event_at": null,
     "signals": {
-      "coverage_score": 48.78,
+      "coverage_score": 48.67,
       "breadth_score": 25,
       "freshness_score": 0,
       "momentum_score": 0,
@@ -701,17 +701,17 @@
   },
   {
     "rank": 36,
-    "id": "console-time",
-    "title": "console.time and console.timeEnd",
-    "score": 73.78,
+    "id": "css-letter-spacing",
+    "title": "letter-spacing CSS property",
+    "score": 73.67,
     "usage": {
-      "fully_supported": 97.57,
+      "fully_supported": 97.34,
       "partially_supported": 0
     },
     "latest_event_type": null,
     "latest_event_at": null,
     "signals": {
-      "coverage_score": 48.78,
+      "coverage_score": 48.67,
       "breadth_score": 25,
       "freshness_score": 0,
       "momentum_score": 0,
@@ -721,17 +721,17 @@
   },
   {
     "rank": 37,
-    "id": "contenteditable",
-    "title": "contenteditable attribute (basic support)",
-    "score": 73.78,
+    "id": "css-mediaqueries",
+    "title": "CSS3 Media Queries",
+    "score": 73.67,
     "usage": {
-      "fully_supported": 97.57,
+      "fully_supported": 97.34,
       "partially_supported": 0
     },
     "latest_event_type": null,
     "latest_event_at": null,
     "signals": {
-      "coverage_score": 48.78,
+      "coverage_score": 48.67,
       "breadth_score": 25,
       "freshness_score": 0,
       "momentum_score": 0,
@@ -741,17 +741,17 @@
   },
   {
     "rank": 38,
-    "id": "cors",
-    "title": "Cross-Origin Resource Sharing",
-    "score": 73.78,
+    "id": "css-namespaces",
+    "title": "CSS namespaces",
+    "score": 73.67,
     "usage": {
-      "fully_supported": 97.57,
+      "fully_supported": 97.34,
       "partially_supported": 0
     },
     "latest_event_type": null,
     "latest_event_at": null,
     "signals": {
-      "coverage_score": 48.78,
+      "coverage_score": 48.67,
       "breadth_score": 25,
       "freshness_score": 0,
       "momentum_score": 0,
@@ -761,17 +761,17 @@
   },
   {
     "rank": 39,
-    "id": "css-animation",
-    "title": "CSS Animation",
-    "score": 73.78,
+    "id": "css-opacity",
+    "title": "CSS3 Opacity",
+    "score": 73.67,
     "usage": {
-      "fully_supported": 97.57,
+      "fully_supported": 97.34,
       "partially_supported": 0
     },
     "latest_event_type": null,
     "latest_event_at": null,
     "signals": {
-      "coverage_score": 48.78,
+      "coverage_score": 48.67,
       "breadth_score": 25,
       "freshness_score": 0,
       "momentum_score": 0,
@@ -781,17 +781,17 @@
   },
   {
     "rank": 40,
-    "id": "css-background-offsets",
-    "title": "CSS background-position edge offsets",
-    "score": 73.78,
+    "id": "css-optional-pseudo",
+    "title": ":optional CSS pseudo-class",
+    "score": 73.67,
     "usage": {
-      "fully_supported": 97.57,
+      "fully_supported": 97.34,
       "partially_supported": 0
     },
     "latest_event_type": null,
     "latest_event_at": null,
     "signals": {
-      "coverage_score": 48.78,
+      "coverage_score": 48.67,
       "breadth_score": 25,
       "freshness_score": 0,
       "momentum_score": 0,
@@ -801,17 +801,17 @@
   },
   {
     "rank": 41,
-    "id": "css-boxshadow",
-    "title": "CSS3 Box-shadow",
-    "score": 73.78,
+    "id": "css-repeating-gradients",
+    "title": "CSS Repeating Gradients",
+    "score": 73.67,
     "usage": {
-      "fully_supported": 97.57,
+      "fully_supported": 97.34,
       "partially_supported": 0
     },
     "latest_event_type": null,
     "latest_event_at": null,
     "signals": {
-      "coverage_score": 48.78,
+      "coverage_score": 48.67,
       "breadth_score": 25,
       "freshness_score": 0,
       "momentum_score": 0,
@@ -821,17 +821,17 @@
   },
   {
     "rank": 42,
-    "id": "css-counters",
-    "title": "CSS Counters",
-    "score": 73.78,
+    "id": "css-sel2",
+    "title": "CSS 2.1 selectors",
+    "score": 73.67,
     "usage": {
-      "fully_supported": 97.57,
+      "fully_supported": 97.34,
       "partially_supported": 0
     },
     "latest_event_type": null,
     "latest_event_at": null,
     "signals": {
-      "coverage_score": 48.78,
+      "coverage_score": 48.67,
       "breadth_score": 25,
       "freshness_score": 0,
       "momentum_score": 0,
@@ -841,17 +841,17 @@
   },
   {
     "rank": 43,
-    "id": "css-first-letter",
-    "title": "::first-letter CSS pseudo-element selector",
-    "score": 73.78,
+    "id": "css-sel3",
+    "title": "CSS3 selectors",
+    "score": 73.67,
     "usage": {
-      "fully_supported": 97.57,
+      "fully_supported": 97.34,
       "partially_supported": 0
     },
     "latest_event_type": null,
     "latest_event_at": null,
     "signals": {
-      "coverage_score": 48.78,
+      "coverage_score": 48.67,
       "breadth_score": 25,
       "freshness_score": 0,
       "momentum_score": 0,
@@ -861,17 +861,17 @@
   },
   {
     "rank": 44,
-    "id": "css-first-line",
-    "title": "CSS first-line pseudo-element",
-    "score": 73.78,
+    "id": "css-table",
+    "title": "CSS Table display",
+    "score": 73.67,
     "usage": {
-      "fully_supported": 97.57,
+      "fully_supported": 97.34,
       "partially_supported": 0
     },
     "latest_event_type": null,
     "latest_event_at": null,
     "signals": {
-      "coverage_score": 48.78,
+      "coverage_score": 48.67,
       "breadth_score": 25,
       "freshness_score": 0,
       "momentum_score": 0,
@@ -881,17 +881,17 @@
   },
   {
     "rank": 45,
-    "id": "css-fixed",
-    "title": "CSS position:fixed",
-    "score": 73.78,
+    "id": "css-textshadow",
+    "title": "CSS3 Text-shadow",
+    "score": 73.67,
     "usage": {
-      "fully_supported": 97.57,
+      "fully_supported": 97.34,
       "partially_supported": 0
     },
     "latest_event_type": null,
     "latest_event_at": null,
     "signals": {
-      "coverage_score": 48.78,
+      "coverage_score": 48.67,
       "breadth_score": 25,
       "freshness_score": 0,
       "momentum_score": 0,
@@ -901,17 +901,17 @@
   },
   {
     "rank": 46,
-    "id": "css-font-stretch",
-    "title": "CSS font-stretch",
-    "score": 73.78,
+    "id": "css3-boxsizing",
+    "title": "CSS3 Box-sizing",
+    "score": 73.67,
     "usage": {
-      "fully_supported": 97.57,
+      "fully_supported": 97.34,
       "partially_supported": 0
     },
     "latest_event_type": null,
     "latest_event_at": null,
     "signals": {
-      "coverage_score": 48.78,
+      "coverage_score": 48.67,
       "breadth_score": 25,
       "freshness_score": 0,
       "momentum_score": 0,
@@ -921,17 +921,17 @@
   },
   {
     "rank": 47,
-    "id": "css-gencontent",
-    "title": "CSS Generated content for pseudo-elements",
-    "score": 73.78,
+    "id": "css3-colors",
+    "title": "CSS3 Colors",
+    "score": 73.67,
     "usage": {
-      "fully_supported": 97.57,
+      "fully_supported": 97.34,
       "partially_supported": 0
     },
     "latest_event_type": null,
     "latest_event_at": null,
     "signals": {
-      "coverage_score": 48.78,
+      "coverage_score": 48.67,
       "breadth_score": 25,
       "freshness_score": 0,
       "momentum_score": 0,
@@ -941,17 +941,17 @@
   },
   {
     "rank": 48,
-    "id": "css-letter-spacing",
-    "title": "letter-spacing CSS property",
-    "score": 73.78,
+    "id": "currentcolor",
+    "title": "CSS currentColor value",
+    "score": 73.67,
     "usage": {
-      "fully_supported": 97.57,
+      "fully_supported": 97.34,
       "partially_supported": 0
     },
     "latest_event_type": null,
     "latest_event_at": null,
     "signals": {
-      "coverage_score": 48.78,
+      "coverage_score": 48.67,
       "breadth_score": 25,
       "freshness_score": 0,
       "momentum_score": 0,
@@ -961,17 +961,17 @@
   },
   {
     "rank": 49,
-    "id": "css-mediaqueries",
-    "title": "CSS3 Media Queries",
-    "score": 73.78,
+    "id": "dataset",
+    "title": "dataset & data-* attributes",
+    "score": 73.67,
     "usage": {
-      "fully_supported": 97.57,
+      "fully_supported": 97.34,
       "partially_supported": 0
     },
     "latest_event_type": null,
     "latest_event_at": null,
     "signals": {
-      "coverage_score": 48.78,
+      "coverage_score": 48.67,
       "breadth_score": 25,
       "freshness_score": 0,
       "momentum_score": 0,
@@ -981,17 +981,17 @@
   },
   {
     "rank": 50,
-    "id": "css-namespaces",
-    "title": "CSS namespaces",
-    "score": 73.78,
+    "id": "dispatchevent",
+    "title": "EventTarget.dispatchEvent",
+    "score": 73.67,
     "usage": {
-      "fully_supported": 97.57,
+      "fully_supported": 97.34,
       "partially_supported": 0
     },
     "latest_event_type": null,
     "latest_event_at": null,
     "signals": {
-      "coverage_score": 48.78,
+      "coverage_score": 48.67,
       "breadth_score": 25,
       "freshness_score": 0,
       "momentum_score": 0,
@@ -1001,17 +1001,17 @@
   },
   {
     "rank": 51,
-    "id": "css-opacity",
-    "title": "CSS3 Opacity",
-    "score": 73.78,
+    "id": "documenthead",
+    "title": "document.head",
+    "score": 73.67,
     "usage": {
-      "fully_supported": 97.57,
+      "fully_supported": 97.34,
       "partially_supported": 0
     },
     "latest_event_type": null,
     "latest_event_at": null,
     "signals": {
-      "coverage_score": 48.78,
+      "coverage_score": 48.67,
       "breadth_score": 25,
       "freshness_score": 0,
       "momentum_score": 0,
@@ -1021,17 +1021,17 @@
   },
   {
     "rank": 52,
-    "id": "css-optional-pseudo",
-    "title": ":optional CSS pseudo-class",
-    "score": 73.78,
+    "id": "dom-range",
+    "title": "Document Object Model Range",
+    "score": 73.67,
     "usage": {
-      "fully_supported": 97.57,
+      "fully_supported": 97.34,
       "partially_supported": 0
     },
     "latest_event_type": null,
     "latest_event_at": null,
     "signals": {
-      "coverage_score": 48.78,
+      "coverage_score": 48.67,
       "breadth_score": 25,
       "freshness_score": 0,
       "momentum_score": 0,
@@ -1041,17 +1041,17 @@
   },
   {
     "rank": 53,
-    "id": "css-repeating-gradients",
-    "title": "CSS Repeating Gradients",
-    "score": 73.78,
+    "id": "domcontentloaded",
+    "title": "DOMContentLoaded",
+    "score": 73.67,
     "usage": {
-      "fully_supported": 97.57,
+      "fully_supported": 97.34,
       "partially_supported": 0
     },
     "latest_event_type": null,
     "latest_event_at": null,
     "signals": {
-      "coverage_score": 48.78,
+      "coverage_score": 48.67,
       "breadth_score": 25,
       "freshness_score": 0,
       "momentum_score": 0,
@@ -1061,17 +1061,17 @@
   },
   {
     "rank": 54,
-    "id": "css-sel2",
-    "title": "CSS 2.1 selectors",
-    "score": 73.78,
+    "id": "element-from-point",
+    "title": "document.elementFromPoint()",
+    "score": 73.67,
     "usage": {
-      "fully_supported": 97.57,
+      "fully_supported": 97.34,
       "partially_supported": 0
     },
     "latest_event_type": null,
     "latest_event_at": null,
     "signals": {
-      "coverage_score": 48.78,
+      "coverage_score": 48.67,
       "breadth_score": 25,
       "freshness_score": 0,
       "momentum_score": 0,
@@ -1081,17 +1081,17 @@
   },
   {
     "rank": 55,
-    "id": "css-sel3",
-    "title": "CSS3 selectors",
-    "score": 73.78,
+    "id": "es5",
+    "title": "ECMAScript 5",
+    "score": 73.67,
     "usage": {
-      "fully_supported": 97.57,
-      "partially_supported": 0
+      "fully_supported": 97.33,
+      "partially_supported": 0.01
     },
     "latest_event_type": null,
     "latest_event_at": null,
     "signals": {
-      "coverage_score": 48.78,
+      "coverage_score": 48.67,
       "breadth_score": 25,
       "freshness_score": 0,
       "momentum_score": 0,
@@ -1101,17 +1101,17 @@
   },
   {
     "rank": 56,
-    "id": "css-table",
-    "title": "CSS Table display",
-    "score": 73.78,
+    "id": "font-feature",
+    "title": "CSS font-feature-settings",
+    "score": 73.67,
     "usage": {
-      "fully_supported": 97.57,
-      "partially_supported": 0
+      "fully_supported": 97.33,
+      "partially_supported": 0.01
     },
     "latest_event_type": null,
     "latest_event_at": null,
     "signals": {
-      "coverage_score": 48.78,
+      "coverage_score": 48.67,
       "breadth_score": 25,
       "freshness_score": 0,
       "momentum_score": 0,
@@ -1121,17 +1121,17 @@
   },
   {
     "rank": 57,
-    "id": "css-textshadow",
-    "title": "CSS3 Text-shadow",
-    "score": 73.78,
+    "id": "fontface",
+    "title": "@font-face Web fonts",
+    "score": 73.67,
     "usage": {
-      "fully_supported": 97.57,
+      "fully_supported": 97.34,
       "partially_supported": 0
     },
     "latest_event_type": null,
     "latest_event_at": null,
     "signals": {
-      "coverage_score": 48.78,
+      "coverage_score": 48.67,
       "breadth_score": 25,
       "freshness_score": 0,
       "momentum_score": 0,
@@ -1141,17 +1141,17 @@
   },
   {
     "rank": 58,
-    "id": "css-transitions",
-    "title": "CSS3 Transitions",
-    "score": 73.78,
+    "id": "form-submit-attributes",
+    "title": "Attributes for form submission",
+    "score": 73.67,
     "usage": {
-      "fully_supported": 97.57,
+      "fully_supported": 97.34,
       "partially_supported": 0
     },
     "latest_event_type": null,
     "latest_event_at": null,
     "signals": {
-      "coverage_score": 48.78,
+      "coverage_score": 48.67,
       "breadth_score": 25,
       "freshness_score": 0,
       "momentum_score": 0,
@@ -1161,17 +1161,17 @@
   },
   {
     "rank": 59,
-    "id": "css3-boxsizing",
-    "title": "CSS3 Box-sizing",
-    "score": 73.78,
+    "id": "geolocation",
+    "title": "Geolocation",
+    "score": 73.67,
     "usage": {
-      "fully_supported": 97.57,
+      "fully_supported": 97.34,
       "partially_supported": 0
     },
     "latest_event_type": null,
     "latest_event_at": null,
     "signals": {
-      "coverage_score": 48.78,
+      "coverage_score": 48.67,
       "breadth_score": 25,
       "freshness_score": 0,
       "momentum_score": 0,
@@ -1181,17 +1181,17 @@
   },
   {
     "rank": 60,
-    "id": "css3-colors",
-    "title": "CSS3 Colors",
-    "score": 73.78,
+    "id": "getboundingclientrect",
+    "title": "Element.getBoundingClientRect()",
+    "score": 73.67,
     "usage": {
-      "fully_supported": 97.57,
+      "fully_supported": 97.34,
       "partially_supported": 0
     },
     "latest_event_type": null,
     "latest_event_at": null,
     "signals": {
-      "coverage_score": 48.78,
+      "coverage_score": 48.67,
       "breadth_score": 25,
       "freshness_score": 0,
       "momentum_score": 0,
@@ -1201,17 +1201,17 @@
   },
   {
     "rank": 61,
-    "id": "currentcolor",
-    "title": "CSS currentColor value",
-    "score": 73.78,
+    "id": "getcomputedstyle",
+    "title": "getComputedStyle",
+    "score": 73.67,
     "usage": {
-      "fully_supported": 97.57,
+      "fully_supported": 97.34,
       "partially_supported": 0
     },
     "latest_event_type": null,
     "latest_event_at": null,
     "signals": {
-      "coverage_score": 48.78,
+      "coverage_score": 48.67,
       "breadth_score": 25,
       "freshness_score": 0,
       "momentum_score": 0,
@@ -1221,17 +1221,17 @@
   },
   {
     "rank": 62,
-    "id": "dataset",
-    "title": "dataset & data-* attributes",
-    "score": 73.78,
+    "id": "getelementsbyclassname",
+    "title": "getElementsByClassName",
+    "score": 73.67,
     "usage": {
-      "fully_supported": 97.57,
+      "fully_supported": 97.34,
       "partially_supported": 0
     },
     "latest_event_type": null,
     "latest_event_at": null,
     "signals": {
-      "coverage_score": 48.78,
+      "coverage_score": 48.67,
       "breadth_score": 25,
       "freshness_score": 0,
       "momentum_score": 0,
@@ -1241,17 +1241,17 @@
   },
   {
     "rank": 63,
-    "id": "dispatchevent",
-    "title": "EventTarget.dispatchEvent",
-    "score": 73.78,
+    "id": "hashchange",
+    "title": "Hashchange event",
+    "score": 73.67,
     "usage": {
-      "fully_supported": 97.57,
+      "fully_supported": 97.34,
       "partially_supported": 0
     },
     "latest_event_type": null,
     "latest_event_at": null,
     "signals": {
-      "coverage_score": 48.78,
+      "coverage_score": 48.67,
       "breadth_score": 25,
       "freshness_score": 0,
       "momentum_score": 0,
@@ -1261,17 +1261,17 @@
   },
   {
     "rank": 64,
-    "id": "document-execcommand",
-    "title": "Document.execCommand()",
-    "score": 73.78,
+    "id": "hidden",
+    "title": "hidden attribute",
+    "score": 73.67,
     "usage": {
-      "fully_supported": 97.57,
+      "fully_supported": 97.34,
       "partially_supported": 0
     },
     "latest_event_type": null,
     "latest_event_at": null,
     "signals": {
-      "coverage_score": 48.78,
+      "coverage_score": 48.67,
       "breadth_score": 25,
       "freshness_score": 0,
       "momentum_score": 0,
@@ -1281,17 +1281,17 @@
   },
   {
     "rank": 65,
-    "id": "documenthead",
-    "title": "document.head",
-    "score": 73.78,
+    "id": "history",
+    "title": "Session history management",
+    "score": 73.67,
     "usage": {
-      "fully_supported": 97.57,
+      "fully_supported": 97.34,
       "partially_supported": 0
     },
     "latest_event_type": null,
     "latest_event_at": null,
     "signals": {
-      "coverage_score": 48.78,
+      "coverage_score": 48.67,
       "breadth_score": 25,
       "freshness_score": 0,
       "momentum_score": 0,
@@ -1301,17 +1301,17 @@
   },
   {
     "rank": 66,
-    "id": "dom-range",
-    "title": "Document Object Model Range",
-    "score": 73.78,
+    "id": "iframe-sandbox",
+    "title": "sandbox attribute for iframes",
+    "score": 73.67,
     "usage": {
-      "fully_supported": 97.57,
+      "fully_supported": 97.34,
       "partially_supported": 0
     },
     "latest_event_type": null,
     "latest_event_at": null,
     "signals": {
-      "coverage_score": 48.78,
+      "coverage_score": 48.67,
       "breadth_score": 25,
       "freshness_score": 0,
       "momentum_score": 0,
@@ -1321,17 +1321,17 @@
   },
   {
     "rank": 67,
-    "id": "domcontentloaded",
-    "title": "DOMContentLoaded",
-    "score": 73.78,
+    "id": "img-naturalwidth-naturalheight",
+    "title": "naturalWidth & naturalHeight image properties",
+    "score": 73.67,
     "usage": {
-      "fully_supported": 97.57,
+      "fully_supported": 97.34,
       "partially_supported": 0
     },
     "latest_event_type": null,
     "latest_event_at": null,
     "signals": {
-      "coverage_score": 48.78,
+      "coverage_score": 48.67,
       "breadth_score": 25,
       "freshness_score": 0,
       "momentum_score": 0,
@@ -1341,17 +1341,17 @@
   },
   {
     "rank": 68,
-    "id": "element-from-point",
-    "title": "document.elementFromPoint()",
-    "score": 73.78,
+    "id": "inline-block",
+    "title": "CSS inline-block",
+    "score": 73.67,
     "usage": {
-      "fully_supported": 97.57,
+      "fully_supported": 97.34,
       "partially_supported": 0
     },
     "latest_event_type": null,
     "latest_event_at": null,
     "signals": {
-      "coverage_score": 48.78,
+      "coverage_score": 48.67,
       "breadth_score": 25,
       "freshness_score": 0,
       "momentum_score": 0,
@@ -1361,17 +1361,17 @@
   },
   {
     "rank": 69,
-    "id": "filereadersync",
-    "title": "FileReaderSync",
-    "score": 73.78,
+    "id": "innertext",
+    "title": "HTMLElement.innerText",
+    "score": 73.67,
     "usage": {
-      "fully_supported": 97.57,
+      "fully_supported": 97.34,
       "partially_supported": 0
     },
     "latest_event_type": null,
     "latest_event_at": null,
     "signals": {
-      "coverage_score": 48.78,
+      "coverage_score": 48.67,
       "breadth_score": 25,
       "freshness_score": 0,
       "momentum_score": 0,
@@ -1381,17 +1381,17 @@
   },
   {
     "rank": 70,
-    "id": "focusin-focusout-events",
-    "title": "focusin & focusout events",
-    "score": 73.78,
+    "id": "input-email-tel-url",
+    "title": "Email, telephone & URL input types",
+    "score": 73.67,
     "usage": {
-      "fully_supported": 97.57,
+      "fully_supported": 97.34,
       "partially_supported": 0
     },
     "latest_event_type": null,
     "latest_event_at": null,
     "signals": {
-      "coverage_score": 48.78,
+      "coverage_score": 48.67,
       "breadth_score": 25,
       "freshness_score": 0,
       "momentum_score": 0,
@@ -1401,17 +1401,17 @@
   },
   {
     "rank": 71,
-    "id": "font-feature",
-    "title": "CSS font-feature-settings",
-    "score": 73.78,
+    "id": "input-event",
+    "title": "input event",
+    "score": 73.67,
     "usage": {
-      "fully_supported": 97.56,
-      "partially_supported": 0.01
+      "fully_supported": 97.34,
+      "partially_supported": 0
     },
     "latest_event_type": null,
     "latest_event_at": null,
     "signals": {
-      "coverage_score": 48.78,
+      "coverage_score": 48.67,
       "breadth_score": 25,
       "freshness_score": 0,
       "momentum_score": 0,
@@ -1421,17 +1421,17 @@
   },
   {
     "rank": 72,
-    "id": "fontface",
-    "title": "@font-face Web fonts",
-    "score": 73.78,
+    "id": "input-pattern",
+    "title": "Pattern attribute for input fields",
+    "score": 73.67,
     "usage": {
-      "fully_supported": 97.57,
-      "partially_supported": 0
+      "fully_supported": 97.33,
+      "partially_supported": 0.01
     },
     "latest_event_type": null,
     "latest_event_at": null,
     "signals": {
-      "coverage_score": 48.78,
+      "coverage_score": 48.67,
       "breadth_score": 25,
       "freshness_score": 0,
       "momentum_score": 0,
@@ -1441,17 +1441,17 @@
   },
   {
     "rank": 73,
-    "id": "form-submit-attributes",
-    "title": "Attributes for form submission",
-    "score": 73.78,
+    "id": "input-placeholder",
+    "title": "input placeholder attribute",
+    "score": 73.67,
     "usage": {
-      "fully_supported": 97.57,
+      "fully_supported": 97.34,
       "partially_supported": 0
     },
     "latest_event_type": null,
     "latest_event_at": null,
     "signals": {
-      "coverage_score": 48.78,
+      "coverage_score": 48.67,
       "breadth_score": 25,
       "freshness_score": 0,
       "momentum_score": 0,
@@ -1461,17 +1461,17 @@
   },
   {
     "rank": 74,
-    "id": "geolocation",
-    "title": "Geolocation",
-    "score": 73.78,
+    "id": "input-search",
+    "title": "Search input type",
+    "score": 73.67,
     "usage": {
-      "fully_supported": 97.57,
+      "fully_supported": 97.34,
       "partially_supported": 0
     },
     "latest_event_type": null,
     "latest_event_at": null,
     "signals": {
-      "coverage_score": 48.78,
+      "coverage_score": 48.67,
       "breadth_score": 25,
       "freshness_score": 0,
       "momentum_score": 0,
@@ -1481,17 +1481,17 @@
   },
   {
     "rank": 75,
-    "id": "getboundingclientrect",
-    "title": "Element.getBoundingClientRect()",
-    "score": 73.78,
+    "id": "input-selection",
+    "title": "Selection controls for input & textarea",
+    "score": 73.67,
     "usage": {
-      "fully_supported": 97.57,
+      "fully_supported": 97.34,
       "partially_supported": 0
     },
     "latest_event_type": null,
     "latest_event_at": null,
     "signals": {
-      "coverage_score": 48.78,
+      "coverage_score": 48.67,
       "breadth_score": 25,
       "freshness_score": 0,
       "momentum_score": 0,
@@ -1501,17 +1501,17 @@
   },
   {
     "rank": 76,
-    "id": "getcomputedstyle",
-    "title": "getComputedStyle",
-    "score": 73.78,
+    "id": "insert-adjacent",
+    "title": "Element.insertAdjacentElement() & Element.insertAdjacentText()",
+    "score": 73.67,
     "usage": {
-      "fully_supported": 97.57,
+      "fully_supported": 97.34,
       "partially_supported": 0
     },
     "latest_event_type": null,
     "latest_event_at": null,
     "signals": {
-      "coverage_score": 48.78,
+      "coverage_score": 48.67,
       "breadth_score": 25,
       "freshness_score": 0,
       "momentum_score": 0,
@@ -1521,17 +1521,17 @@
   },
   {
     "rank": 77,
-    "id": "getelementsbyclassname",
-    "title": "getElementsByClassName",
-    "score": 73.78,
+    "id": "insertadjacenthtml",
+    "title": "Element.insertAdjacentHTML()",
+    "score": 73.67,
     "usage": {
-      "fully_supported": 97.57,
+      "fully_supported": 97.34,
       "partially_supported": 0
     },
     "latest_event_type": null,
     "latest_event_at": null,
     "signals": {
-      "coverage_score": 48.78,
+      "coverage_score": 48.67,
       "breadth_score": 25,
       "freshness_score": 0,
       "momentum_score": 0,
@@ -1541,17 +1541,17 @@
   },
   {
     "rank": 78,
-    "id": "getrandomvalues",
-    "title": "crypto.getRandomValues()",
-    "score": 73.78,
+    "id": "json",
+    "title": "JSON parsing",
+    "score": 73.67,
     "usage": {
-      "fully_supported": 97.57,
+      "fully_supported": 97.34,
       "partially_supported": 0
     },
     "latest_event_type": null,
     "latest_event_at": null,
     "signals": {
-      "coverage_score": 48.78,
+      "coverage_score": 48.67,
       "breadth_score": 25,
       "freshness_score": 0,
       "momentum_score": 0,
@@ -1561,17 +1561,17 @@
   },
   {
     "rank": 79,
-    "id": "hashchange",
-    "title": "Hashchange event",
-    "score": 73.78,
+    "id": "keyboardevent-location",
+    "title": "KeyboardEvent.location",
+    "score": 73.67,
     "usage": {
-      "fully_supported": 97.57,
-      "partially_supported": 0
+      "fully_supported": 97.33,
+      "partially_supported": 0.01
     },
     "latest_event_type": null,
     "latest_event_at": null,
     "signals": {
-      "coverage_score": 48.78,
+      "coverage_score": 48.67,
       "breadth_score": 25,
       "freshness_score": 0,
       "momentum_score": 0,
@@ -1581,17 +1581,17 @@
   },
   {
     "rank": 80,
-    "id": "hidden",
-    "title": "hidden attribute",
-    "score": 73.78,
+    "id": "localecompare",
+    "title": "localeCompare()",
+    "score": 73.67,
     "usage": {
-      "fully_supported": 97.57,
-      "partially_supported": 0
+      "fully_supported": 97.33,
+      "partially_supported": 0.01
     },
     "latest_event_type": null,
     "latest_event_at": null,
     "signals": {
-      "coverage_score": 48.78,
+      "coverage_score": 48.67,
       "breadth_score": 25,
       "freshness_score": 0,
       "momentum_score": 0,
@@ -1601,17 +1601,17 @@
   },
   {
     "rank": 81,
-    "id": "high-resolution-time",
-    "title": "High Resolution Time API",
-    "score": 73.78,
+    "id": "matchmedia",
+    "title": "matchMedia",
+    "score": 73.67,
     "usage": {
-      "fully_supported": 97.56,
+      "fully_supported": 97.34,
       "partially_supported": 0
     },
     "latest_event_type": null,
     "latest_event_at": null,
     "signals": {
-      "coverage_score": 48.78,
+      "coverage_score": 48.67,
       "breadth_score": 25,
       "freshness_score": 0,
       "momentum_score": 0,
@@ -1621,17 +1621,17 @@
   },
   {
     "rank": 82,
-    "id": "history",
-    "title": "Session history management",
-    "score": 73.78,
+    "id": "maxlength",
+    "title": "maxlength attribute for input and textarea elements",
+    "score": 73.67,
     "usage": {
-      "fully_supported": 97.57,
+      "fully_supported": 97.34,
       "partially_supported": 0
     },
     "latest_event_type": null,
     "latest_event_at": null,
     "signals": {
-      "coverage_score": 48.78,
+      "coverage_score": 48.67,
       "breadth_score": 25,
       "freshness_score": 0,
       "momentum_score": 0,
@@ -1641,17 +1641,17 @@
   },
   {
     "rank": 83,
-    "id": "iframe-sandbox",
-    "title": "sandbox attribute for iframes",
-    "score": 73.78,
+    "id": "minmaxwh",
+    "title": "CSS min/max-width/height",
+    "score": 73.67,
     "usage": {
-      "fully_supported": 97.57,
+      "fully_supported": 97.34,
       "partially_supported": 0
     },
     "latest_event_type": null,
     "latest_event_at": null,
     "signals": {
-      "coverage_score": 48.78,
+      "coverage_score": 48.67,
       "breadth_score": 25,
       "freshness_score": 0,
       "momentum_score": 0,
@@ -1661,17 +1661,17 @@
   },
   {
     "rank": 84,
-    "id": "img-naturalwidth-naturalheight",
-    "title": "naturalWidth & naturalHeight image properties",
-    "score": 73.78,
+    "id": "mp3",
+    "title": "MP3 audio format",
+    "score": 73.67,
     "usage": {
-      "fully_supported": 97.57,
+      "fully_supported": 97.34,
       "partially_supported": 0
     },
     "latest_event_type": null,
     "latest_event_at": null,
     "signals": {
-      "coverage_score": 48.78,
+      "coverage_score": 48.67,
       "breadth_score": 25,
       "freshness_score": 0,
       "momentum_score": 0,
@@ -1681,17 +1681,17 @@
   },
   {
     "rank": 85,
-    "id": "inline-block",
-    "title": "CSS inline-block",
-    "score": 73.78,
+    "id": "mpeg4",
+    "title": "MPEG-4/H.264 video format",
+    "score": 73.67,
     "usage": {
-      "fully_supported": 97.57,
+      "fully_supported": 97.34,
       "partially_supported": 0
     },
     "latest_event_type": null,
     "latest_event_at": null,
     "signals": {
-      "coverage_score": 48.78,
+      "coverage_score": 48.67,
       "breadth_score": 25,
       "freshness_score": 0,
       "momentum_score": 0,
@@ -1701,17 +1701,17 @@
   },
   {
     "rank": 86,
-    "id": "innertext",
-    "title": "HTMLElement.innerText",
-    "score": 73.78,
+    "id": "multibackgrounds",
+    "title": "CSS3 Multiple backgrounds",
+    "score": 73.67,
     "usage": {
-      "fully_supported": 97.57,
+      "fully_supported": 97.34,
       "partially_supported": 0
     },
     "latest_event_type": null,
     "latest_event_at": null,
     "signals": {
-      "coverage_score": 48.78,
+      "coverage_score": 48.67,
       "breadth_score": 25,
       "freshness_score": 0,
       "momentum_score": 0,
@@ -1721,17 +1721,17 @@
   },
   {
     "rank": 87,
-    "id": "input-email-tel-url",
-    "title": "Email, telephone & URL input types",
-    "score": 73.78,
+    "id": "namevalue-storage",
+    "title": "Web Storage - name/value pairs",
+    "score": 73.67,
     "usage": {
-      "fully_supported": 97.57,
+      "fully_supported": 97.34,
       "partially_supported": 0
     },
     "latest_event_type": null,
     "latest_event_at": null,
     "signals": {
-      "coverage_score": 48.78,
+      "coverage_score": 48.67,
       "breadth_score": 25,
       "freshness_score": 0,
       "momentum_score": 0,
@@ -1741,17 +1741,17 @@
   },
   {
     "rank": 88,
-    "id": "input-event",
-    "title": "input event",
-    "score": 73.78,
+    "id": "online-status",
+    "title": "Online/offline status",
+    "score": 73.67,
     "usage": {
-      "fully_supported": 97.57,
+      "fully_supported": 97.34,
       "partially_supported": 0
     },
     "latest_event_type": null,
     "latest_event_at": null,
     "signals": {
-      "coverage_score": 48.78,
+      "coverage_score": 48.67,
       "breadth_score": 25,
       "freshness_score": 0,
       "momentum_score": 0,
@@ -1761,17 +1761,17 @@
   },
   {
     "rank": 89,
-    "id": "input-pattern",
-    "title": "Pattern attribute for input fields",
-    "score": 73.78,
+    "id": "page-transition-events",
+    "title": "PageTransitionEvent",
+    "score": 73.67,
     "usage": {
-      "fully_supported": 97.57,
+      "fully_supported": 97.34,
       "partially_supported": 0
     },
     "latest_event_type": null,
     "latest_event_at": null,
     "signals": {
-      "coverage_score": 48.78,
+      "coverage_score": 48.67,
       "breadth_score": 25,
       "freshness_score": 0,
       "momentum_score": 0,
@@ -1781,17 +1781,17 @@
   },
   {
     "rank": 90,
-    "id": "input-placeholder",
-    "title": "input placeholder attribute",
-    "score": 73.78,
+    "id": "png-alpha",
+    "title": "PNG alpha transparency",
+    "score": 73.67,
     "usage": {
-      "fully_supported": 97.57,
+      "fully_supported": 97.34,
       "partially_supported": 0
     },
     "latest_event_type": null,
     "latest_event_at": null,
     "signals": {
-      "coverage_score": 48.78,
+      "coverage_score": 48.67,
       "breadth_score": 25,
       "freshness_score": 0,
       "momentum_score": 0,
@@ -1801,17 +1801,17 @@
   },
   {
     "rank": 91,
-    "id": "input-range",
-    "title": "Range input type",
-    "score": 73.78,
+    "id": "pointer-events",
+    "title": "CSS pointer-events (for HTML)",
+    "score": 73.67,
     "usage": {
-      "fully_supported": 97.57,
+      "fully_supported": 97.34,
       "partially_supported": 0
     },
     "latest_event_type": null,
     "latest_event_at": null,
     "signals": {
-      "coverage_score": 48.78,
+      "coverage_score": 48.67,
       "breadth_score": 25,
       "freshness_score": 0,
       "momentum_score": 0,
@@ -1821,17 +1821,17 @@
   },
   {
     "rank": 92,
-    "id": "input-search",
-    "title": "Search input type",
-    "score": 73.78,
+    "id": "queryselector",
+    "title": "querySelector/querySelectorAll",
+    "score": 73.67,
     "usage": {
-      "fully_supported": 97.57,
+      "fully_supported": 97.34,
       "partially_supported": 0
     },
     "latest_event_type": null,
     "latest_event_at": null,
     "signals": {
-      "coverage_score": 48.78,
+      "coverage_score": 48.67,
       "breadth_score": 25,
       "freshness_score": 0,
       "momentum_score": 0,
@@ -1841,17 +1841,17 @@
   },
   {
     "rank": 93,
-    "id": "input-selection",
-    "title": "Selection controls for input & textarea",
-    "score": 73.78,
+    "id": "rem",
+    "title": "rem (root em) units",
+    "score": 73.67,
     "usage": {
-      "fully_supported": 97.57,
+      "fully_supported": 97.34,
       "partially_supported": 0
     },
     "latest_event_type": null,
     "latest_event_at": null,
     "signals": {
-      "coverage_score": 48.78,
+      "coverage_score": 48.67,
       "breadth_score": 25,
       "freshness_score": 0,
       "momentum_score": 0,
@@ -1861,17 +1861,17 @@
   },
   {
     "rank": 94,
-    "id": "insert-adjacent",
-    "title": "Element.insertAdjacentElement() & Element.insertAdjacentText()",
-    "score": 73.78,
+    "id": "script-async",
+    "title": "async attribute for external scripts",
+    "score": 73.67,
     "usage": {
-      "fully_supported": 97.57,
+      "fully_supported": 97.34,
       "partially_supported": 0
     },
     "latest_event_type": null,
     "latest_event_at": null,
     "signals": {
-      "coverage_score": 48.78,
+      "coverage_score": 48.67,
       "breadth_score": 25,
       "freshness_score": 0,
       "momentum_score": 0,
@@ -1881,17 +1881,17 @@
   },
   {
     "rank": 95,
-    "id": "insertadjacenthtml",
-    "title": "Element.insertAdjacentHTML()",
-    "score": 73.78,
+    "id": "script-defer",
+    "title": "defer attribute for external scripts",
+    "score": 73.67,
     "usage": {
-      "fully_supported": 97.57,
+      "fully_supported": 97.34,
       "partially_supported": 0
     },
     "latest_event_type": null,
     "latest_event_at": null,
     "signals": {
-      "coverage_score": 48.78,
+      "coverage_score": 48.67,
       "breadth_score": 25,
       "freshness_score": 0,
       "momentum_score": 0,
@@ -1901,17 +1901,17 @@
   },
   {
     "rank": 96,
-    "id": "internationalization",
-    "title": "Internationalization API",
-    "score": 73.78,
+    "id": "sni",
+    "title": "Server Name Indication",
+    "score": 73.67,
     "usage": {
-      "fully_supported": 97.56,
+      "fully_supported": 97.34,
       "partially_supported": 0
     },
     "latest_event_type": null,
     "latest_event_at": null,
     "signals": {
-      "coverage_score": 48.78,
+      "coverage_score": 48.67,
       "breadth_score": 25,
       "freshness_score": 0,
       "momentum_score": 0,
@@ -1921,17 +1921,17 @@
   },
   {
     "rank": 97,
-    "id": "json",
-    "title": "JSON parsing",
-    "score": 73.78,
+    "id": "svg-css",
+    "title": "SVG in CSS backgrounds",
+    "score": 73.67,
     "usage": {
-      "fully_supported": 97.57,
+      "fully_supported": 97.34,
       "partially_supported": 0
     },
     "latest_event_type": null,
     "latest_event_at": null,
     "signals": {
-      "coverage_score": 48.78,
+      "coverage_score": 48.67,
       "breadth_score": 25,
       "freshness_score": 0,
       "momentum_score": 0,
@@ -1941,17 +1941,17 @@
   },
   {
     "rank": 98,
-    "id": "keyboardevent-getmodifierstate",
-    "title": "KeyboardEvent.getModifierState()",
-    "score": 73.78,
+    "id": "svg-html5",
+    "title": "Inline SVG in HTML5",
+    "score": 73.67,
     "usage": {
-      "fully_supported": 97.56,
+      "fully_supported": 97.34,
       "partially_supported": 0
     },
     "latest_event_type": null,
     "latest_event_at": null,
     "signals": {
-      "coverage_score": 48.78,
+      "coverage_score": 48.67,
       "breadth_score": 25,
       "freshness_score": 0,
       "momentum_score": 0,
@@ -1961,17 +1961,17 @@
   },
   {
     "rank": 99,
-    "id": "keyboardevent-location",
-    "title": "KeyboardEvent.location",
-    "score": 73.78,
+    "id": "svg-img",
+    "title": "SVG in HTML img element",
+    "score": 73.67,
     "usage": {
-      "fully_supported": 97.56,
-      "partially_supported": 0
+      "fully_supported": 97.33,
+      "partially_supported": 0.01
     },
     "latest_event_type": null,
     "latest_event_at": null,
     "signals": {
-      "coverage_score": 48.78,
+      "coverage_score": 48.67,
       "breadth_score": 25,
       "freshness_score": 0,
       "momentum_score": 0,
@@ -1981,17 +1981,17 @@
   },
   {
     "rank": 100,
-    "id": "localecompare",
-    "title": "localeCompare()",
-    "score": 73.78,
+    "id": "text-overflow",
+    "title": "CSS3 Text-overflow",
+    "score": 73.67,
     "usage": {
-      "fully_supported": 97.56,
-      "partially_supported": 0.01
+      "fully_supported": 97.34,
+      "partially_supported": 0
     },
     "latest_event_type": null,
     "latest_event_at": null,
     "signals": {
-      "coverage_score": 48.78,
+      "coverage_score": 48.67,
       "breadth_score": 25,
       "freshness_score": 0,
       "momentum_score": 0,
