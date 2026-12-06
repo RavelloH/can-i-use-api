@@ -175,12 +175,12 @@
     ]
   },
   "hot": {
-    "rank": 485,
-    "score": 39.73,
+    "rank": 486,
+    "score": 39.66,
     "signals": {
       "coverage_score": 7.56,
       "breadth_score": 5,
-      "freshness_score": 19.17,
+      "freshness_score": 19.1,
       "momentum_score": 8,
       "added_score": 0,
       "current_supported_browsers": 2
@@ -1179,6 +1179,6 @@
   },
   "source": {
     "repository": "https://github.com/Fyrd/caniuse.git",
-    "commit": "c87214e1054b988fd8d46187d63b35db4e976ca4"
+    "commit": "c5776dbb71c33e267876906287fca9b60c7bcb22"
   }
 }

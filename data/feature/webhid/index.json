@@ -42,15 +42,32 @@
     "fully_supported": 29.86,
     "partially_supported": 0
   },
-  "latest_event": null,
+  "latest_event": {
+    "type": "support",
+    "date": "2026-12-05T12:37:51-08:00",
+    "summary": "Chrome for Android 158 is shipping WebHID (#7615)",
+    "commit": {
+      "sha": "c5776dbb71c33e267876906287fca9b60c7bcb22",
+      "url": "https://github.com/Fyrd/caniuse/commit/c5776dbb71c33e267876906287fca9b60c7bcb22"
+    },
+    "improved_count": 1,
+    "changes": [
+      {
+        "browser": "and_chr",
+        "version": "158",
+        "from": "n",
+        "to": "y"
+      }
+    ]
+  },
   "hot": {
-    "rank": 505,
-    "score": 22.43,
+    "rank": 472,
+    "score": 48.88,
     "signals": {
       "coverage_score": 14.93,
       "breadth_score": 7.5,
-      "freshness_score": 0,
-      "momentum_score": 0,
+      "freshness_score": 23.95,
+      "momentum_score": 2.5,
       "added_score": 0,
       "current_supported_browsers": 3
     }
@@ -1048,6 +1065,6 @@
   },
   "source": {
     "repository": "https://github.com/Fyrd/caniuse.git",
-    "commit": "c87214e1054b988fd8d46187d63b35db4e976ca4"
+    "commit": "c5776dbb71c33e267876906287fca9b60c7bcb22"
   }
 }
