@@ -62,7 +62,7 @@
   "parent": "loading-lazy-attr",
   "chrome_id": "5200068565139456",
   "usage": {
-    "fully_supported": 69.47,
+    "fully_supported": 70.24,
     "partially_supported": 0
   },
   "latest_event": {
@@ -90,15 +90,15 @@
     ]
   },
   "hot": {
-    "rank": 445,
-    "score": 58.56,
+    "rank": 442,
+    "score": 61.37,
     "signals": {
-      "coverage_score": 34.73,
-      "breadth_score": 12.5,
-      "freshness_score": 7.37,
+      "coverage_score": 35.12,
+      "breadth_score": 15,
+      "freshness_score": 7.29,
       "momentum_score": 3.96,
       "added_score": 0,
-      "current_supported_browsers": 5
+      "current_supported_browsers": 6
     }
   },
   "support": {
@@ -1009,10 +1009,10 @@
         "browser": "Samsung Internet",
         "type": "mobile",
         "current_version": "31",
-        "current_status": "n",
+        "current_status": "y",
         "current_global_usage": 0.77,
-        "first_partial_version": null,
-        "first_full_version": null,
+        "first_partial_version": "31",
+        "first_full_version": "31",
         "stats": {
           "4": "n",
           "20": "n",
@@ -1026,7 +1026,7 @@
           "28": "n",
           "29": "n",
           "30": "n",
-          "31": "n",
+          "31": "y",
           "5.0-5.4": "n",
           "6.2-6.4": "n",
           "7.2-7.4": "n",
@@ -1094,6 +1094,6 @@
   },
   "source": {
     "repository": "https://github.com/Fyrd/caniuse.git",
-    "commit": "c5776dbb71c33e267876906287fca9b60c7bcb22"
+    "commit": "91eb185f1a9fe661f65b4ee20b482b1b2c5f1440"
   }
 }

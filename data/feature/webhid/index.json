@@ -39,7 +39,7 @@
   "parent": null,
   "chrome_id": "5172464636133376",
   "usage": {
-    "fully_supported": 29.86,
+    "fully_supported": 75.13,
     "partially_supported": 0
   },
   "latest_event": {
@@ -61,15 +61,15 @@
     ]
   },
   "hot": {
-    "rank": 472,
-    "score": 48.88,
+    "rank": 21,
+    "score": 73.94,
     "signals": {
-      "coverage_score": 14.93,
-      "breadth_score": 7.5,
-      "freshness_score": 23.95,
+      "coverage_score": 37.56,
+      "breadth_score": 10,
+      "freshness_score": 23.88,
       "momentum_score": 2.5,
       "added_score": 0,
-      "current_supported_browsers": 3
+      "current_supported_browsers": 4
     }
   },
   "support": {
@@ -919,12 +919,12 @@
         "browser": "Chrome for Android",
         "type": "mobile",
         "current_version": "158",
-        "current_status": "n",
+        "current_status": "y",
         "current_global_usage": 45.27,
-        "first_partial_version": null,
-        "first_full_version": null,
+        "first_partial_version": "158",
+        "first_full_version": "158",
         "stats": {
-          "158": "n"
+          "158": "y"
         }
       },
       {
@@ -1065,6 +1065,6 @@
   },
   "source": {
     "repository": "https://github.com/Fyrd/caniuse.git",
-    "commit": "c5776dbb71c33e267876906287fca9b60c7bcb22"
+    "commit": "91eb185f1a9fe661f65b4ee20b482b1b2c5f1440"
   }
 }

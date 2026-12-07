@@ -36,7 +36,7 @@
   "parent": null,
   "chrome_id": null,
   "usage": {
-    "fully_supported": 72.5,
+    "fully_supported": 73.28,
     "partially_supported": 0.17
   },
   "latest_event": {
@@ -64,15 +64,15 @@
     ]
   },
   "hot": {
-    "rank": 449,
-    "score": 58.24,
+    "rank": 443,
+    "score": 61.06,
     "signals": {
-      "coverage_score": 36.28,
-      "breadth_score": 17.5,
-      "freshness_score": 0.5,
+      "coverage_score": 36.67,
+      "breadth_score": 20,
+      "freshness_score": 0.43,
       "momentum_score": 3.96,
       "added_score": 0,
-      "current_supported_browsers": 7
+      "current_supported_browsers": 8
     }
   },
   "support": {
@@ -983,10 +983,10 @@
         "browser": "Samsung Internet",
         "type": "mobile",
         "current_version": "31",
-        "current_status": "n d #2",
+        "current_status": "y",
         "current_global_usage": 0.77,
-        "first_partial_version": null,
-        "first_full_version": null,
+        "first_partial_version": "31",
+        "first_full_version": "31",
         "stats": {
           "4": "n",
           "20": "n d #2",
@@ -1000,7 +1000,7 @@
           "28": "n d #2",
           "29": "n d #2",
           "30": "n d #2",
-          "31": "n d #2",
+          "31": "y",
           "5.0-5.4": "n d #2",
           "6.2-6.4": "n d #2",
           "7.2-7.4": "n d #2",
@@ -1068,6 +1068,6 @@
   },
   "source": {
     "repository": "https://github.com/Fyrd/caniuse.git",
-    "commit": "c5776dbb71c33e267876906287fca9b60c7bcb22"
+    "commit": "91eb185f1a9fe661f65b4ee20b482b1b2c5f1440"
   }
 }

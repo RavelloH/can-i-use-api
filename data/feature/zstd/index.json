@@ -50,7 +50,7 @@
   "parent": null,
   "chrome_id": "6186023867908096",
   "usage": {
-    "fully_supported": 83.99,
+    "fully_supported": 84.19,
     "partially_supported": 2.04
   },
   "latest_event": {
@@ -72,12 +72,12 @@
     ]
   },
   "hot": {
-    "rank": 388,
-    "score": 71.08,
+    "rank": 390,
+    "score": 71.1,
     "signals": {
-      "coverage_score": 42.3,
+      "coverage_score": 42.4,
       "breadth_score": 22.5,
-      "freshness_score": 3.78,
+      "freshness_score": 3.7,
       "momentum_score": 2.5,
       "added_score": 0,
       "current_supported_browsers": 9
@@ -1076,6 +1076,6 @@
   },
   "source": {
     "repository": "https://github.com/Fyrd/caniuse.git",
-    "commit": "c5776dbb71c33e267876906287fca9b60c7bcb22"
+    "commit": "91eb185f1a9fe661f65b4ee20b482b1b2c5f1440"
   }
 }
