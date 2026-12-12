@@ -1,5 +1,41 @@
 [
   {
+    "id": "cross-document-view-transitions",
+    "title": "View Transitions (cross-document)",
+    "type": "support",
+    "date": "2026-12-11T20:38:08-08:00",
+    "summary": "Update cross-document-view-transitions.json (#7621)",
+    "usage": {
+      "fully_supported": 88.36,
+      "partially_supported": 1.53
+    },
+    "commit": {
+      "sha": "89bb4ffc35cd284abe2675f8251e2e375bf20ed8",
+      "url": "https://github.com/Fyrd/caniuse/commit/89bb4ffc35cd284abe2675f8251e2e375bf20ed8"
+    },
+    "improved_count": 3,
+    "changes": [
+      {
+        "browser": "firefox",
+        "version": "162",
+        "from": "a #2",
+        "to": "y"
+      },
+      {
+        "browser": "firefox",
+        "version": "163",
+        "from": "a #2",
+        "to": "y"
+      },
+      {
+        "browser": "firefox",
+        "version": "164",
+        "from": "a #2",
+        "to": "y"
+      }
+    ]
+  },
+  {
     "id": "sharedworkers",
     "title": "Shared Web Workers",
     "type": "support",
@@ -1008,36 +1044,6 @@
     ]
   },
   {
-    "id": "cross-document-view-transitions",
-    "title": "View Transitions (cross-document)",
-    "type": "support",
-    "date": "2025-08-30T14:52:29-07:00",
-    "summary": "Firefox is letting View Transitions ride the trains in 144 (#7374)",
-    "usage": {
-      "fully_supported": 87.99,
-      "partially_supported": 1.91
-    },
-    "commit": {
-      "sha": "bb48b93521036cf40ea313f070f3ad345452843e",
-      "url": "https://github.com/Fyrd/caniuse/commit/bb48b93521036cf40ea313f070f3ad345452843e"
-    },
-    "improved_count": 2,
-    "changes": [
-      {
-        "browser": "firefox",
-        "version": "144",
-        "from": "n d #1",
-        "to": "a #2"
-      },
-      {
-        "browser": "firefox",
-        "version": "145",
-        "from": "n d #1",
-        "to": "a #2"
-      }
-    ]
-  },
-  {
     "id": "view-transitions",
     "title": "View Transitions API (single-document)",
     "type": "support",
@@ -1262,66 +1268,6 @@
         "version": "142",
         "from": "n d #1",
         "to": "a d #1 #6"
-      }
-    ]
-  },
-  {
-    "id": "trusted-types",
-    "title": "Trusted Types for DOM manipulation",
-    "type": "support",
-    "date": "2025-06-12T21:24:51-07:00",
-    "summary": "Safari 26: SVG favicons, WebGPU, Anchor Positioning, Trusted Types & WebCodecs (#7332)",
-    "usage": {
-      "fully_supported": 92.27,
-      "partially_supported": 0
-    },
-    "commit": {
-      "sha": "70efdadc29e483a4c156e52d43a5e462f6a76598",
-      "url": "https://github.com/Fyrd/caniuse/commit/70efdadc29e483a4c156e52d43a5e462f6a76598"
-    },
-    "improved_count": 2,
-    "changes": [
-      {
-        "browser": "safari",
-        "version": "26.0",
-        "from": "n",
-        "to": "y"
-      },
-      {
-        "browser": "ios_saf",
-        "version": "26.0",
-        "from": "n",
-        "to": "y"
-      }
-    ]
-  },
-  {
-    "id": "webcodecs",
-    "title": "WebCodecs API",
-    "type": "support",
-    "date": "2025-06-12T21:24:51-07:00",
-    "summary": "Safari 26: SVG favicons, WebGPU, Anchor Positioning, Trusted Types & WebCodecs (#7332)",
-    "usage": {
-      "fully_supported": 91.89,
-      "partially_supported": 3.97
-    },
-    "commit": {
-      "sha": "70efdadc29e483a4c156e52d43a5e462f6a76598",
-      "url": "https://github.com/Fyrd/caniuse/commit/70efdadc29e483a4c156e52d43a5e462f6a76598"
-    },
-    "improved_count": 2,
-    "changes": [
-      {
-        "browser": "safari",
-        "version": "26.0",
-        "from": "a #1",
-        "to": "y"
-      },
-      {
-        "browser": "ios_saf",
-        "version": "26.0",
-        "from": "a #1",
-        "to": "y"
       }
     ]
   }

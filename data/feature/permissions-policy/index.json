@@ -100,9 +100,9 @@
         "short_name": "Edge",
         "browser": "Edge",
         "type": "desktop",
-        "current_version": "158",
+        "current_version": "159",
         "current_status": "a #1 #2",
-        "current_global_usage": 1.13,
+        "current_global_usage": 0,
         "first_partial_version": "88",
         "first_full_version": null,
         "stats": {
@@ -191,7 +191,8 @@
           "155": "a #1 #2",
           "156": "a #1 #2",
           "157": "a #1 #2",
-          "158": "a #1 #2"
+          "158": "a #1 #2",
+          "159": "a #1 #2"
         }
       },
       {
@@ -200,9 +201,9 @@
         "short_name": "FF",
         "browser": "Firefox",
         "type": "desktop",
-        "current_version": "161",
+        "current_version": "162",
         "current_status": "n #2",
-        "current_global_usage": 0.18,
+        "current_global_usage": 0,
         "first_partial_version": null,
         "first_full_version": null,
         "stats": {
@@ -369,6 +370,7 @@
           "162": "n #2",
           "163": "n #2",
           "164": "n #2",
+          "165": "n #2",
           "3.5": "n",
           "3.6": "n"
         }
@@ -379,9 +381,9 @@
         "short_name": "Chr.",
         "browser": "Chrome",
         "type": "desktop",
-        "current_version": "158",
+        "current_version": "159",
         "current_status": "a #1 #2",
-        "current_global_usage": 3.28,
+        "current_global_usage": 0.05,
         "first_partial_version": "88",
         "first_full_version": null,
         "stats": {
@@ -541,7 +543,8 @@
           "158": "a #1 #2",
           "159": "a #1 #2",
           "160": "a #1 #2",
-          "161": "a #1 #2"
+          "161": "a #1 #2",
+          "162": "a #1 #2"
         }
       },
       {
@@ -624,9 +627,9 @@
         "short_name": "Op.",
         "browser": "Opera",
         "type": "desktop",
-        "current_version": "140",
+        "current_version": "142",
         "current_status": "a #1 #2",
-        "current_global_usage": 0.21,
+        "current_global_usage": 0,
         "first_partial_version": "95",
         "first_full_version": null,
         "stats": {
@@ -754,6 +757,8 @@
           "138": "a #1 #2",
           "139": "a #1 #2",
           "140": "a #1 #2",
+          "141": "a #1 #2",
+          "142": "a #1 #2",
           "9.5-9.6": "n",
           "10.0-10.1": "n",
           "10.5": "n",
@@ -856,7 +861,7 @@
         "short_name": "And.",
         "browser": "Android Browser",
         "type": "mobile",
-        "current_version": "158",
+        "current_version": "159",
         "current_status": "n #2",
         "current_global_usage": 0.02,
         "first_partial_version": null,
@@ -864,7 +869,7 @@
         "stats": {
           "3": "n",
           "4": "n",
-          "158": "n #2",
+          "159": "n #2",
           "2.1": "n",
           "2.2": "n",
           "2.3": "n",
@@ -917,13 +922,13 @@
         "short_name": "Chr/And.",
         "browser": "Chrome for Android",
         "type": "mobile",
-        "current_version": "158",
+        "current_version": "159",
         "current_status": "a #1 #2",
         "current_global_usage": 45.27,
-        "first_partial_version": "158",
+        "first_partial_version": "159",
         "first_full_version": null,
         "stats": {
-          "158": "a #1 #2"
+          "159": "a #1 #2"
         }
       },
       {
@@ -932,13 +937,13 @@
         "short_name": "FF/And.",
         "browser": "Firefox for Android",
         "type": "mobile",
-        "current_version": "161",
+        "current_version": "162",
         "current_status": "n #2",
         "current_global_usage": 0.37,
         "first_partial_version": null,
         "first_full_version": null,
         "stats": {
-          "161": "n #2"
+          "162": "n #2"
         }
       },
       {
@@ -1064,6 +1069,6 @@
   },
   "source": {
     "repository": "https://github.com/Fyrd/caniuse.git",
-    "commit": "91eb185f1a9fe661f65b4ee20b482b1b2c5f1440"
+    "commit": "e334e98be628db1dff8150324677cdef7c9396f4"
   }
 }
