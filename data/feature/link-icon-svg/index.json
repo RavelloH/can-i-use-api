@@ -69,12 +69,12 @@
     ]
   },
   "hot": {
-    "rank": 15,
-    "score": 75.83,
+    "rank": 17,
+    "score": 75.75,
     "signals": {
       "coverage_score": 46.09,
       "breadth_score": 22.5,
-      "freshness_score": 4.74,
+      "freshness_score": 4.66,
       "momentum_score": 2.5,
       "added_score": 0,
       "current_supported_browsers": 9
@@ -562,9 +562,9 @@
         "short_name": "Saf.",
         "browser": "Safari",
         "type": "desktop",
-        "current_version": "27.2",
+        "current_version": "27.3",
         "current_status": "y",
-        "current_global_usage": 0.43,
+        "current_global_usage": 0.01,
         "first_partial_version": "27",
         "first_full_version": "27",
         "stats": {
@@ -627,6 +627,7 @@
           "27.1": "y",
           "27.2": "y",
           "27.3": "y",
+          "27.4": "y",
           "TP": "y"
         }
       },
@@ -784,9 +785,9 @@
         "short_name": "iOS",
         "browser": "Safari on iOS",
         "type": "mobile",
-        "current_version": "27.2",
+        "current_version": "27.3",
         "current_status": "y",
-        "current_global_usage": 2.77,
+        "current_global_usage": 0,
         "first_partial_version": "26.0",
         "first_full_version": "26.0",
         "stats": {
@@ -846,7 +847,8 @@
           "26.6-26.7": "y",
           "27.0": "y",
           "27.1": "y",
-          "27.2": "y"
+          "27.2": "y",
+          "27.3": "y"
         }
       },
       {
@@ -1078,6 +1080,6 @@
   },
   "source": {
     "repository": "https://github.com/Fyrd/caniuse.git",
-    "commit": "e334e98be628db1dff8150324677cdef7c9396f4"
+    "commit": "e074acf653c4a8a3c3280551a83fa9c2d9d1535c"
   }
 }

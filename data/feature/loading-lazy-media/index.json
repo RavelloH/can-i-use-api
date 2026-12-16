@@ -91,11 +91,11 @@
   },
   "hot": {
     "rank": 442,
-    "score": 60.89,
+    "score": 60.82,
     "signals": {
       "coverage_score": 35.12,
       "breadth_score": 15,
-      "freshness_score": 6.81,
+      "freshness_score": 6.74,
       "momentum_score": 3.96,
       "added_score": 0,
       "current_supported_browsers": 6
@@ -583,9 +583,9 @@
         "short_name": "Saf.",
         "browser": "Safari",
         "type": "desktop",
-        "current_version": "27.2",
+        "current_version": "27.3",
         "current_status": "n",
-        "current_global_usage": 0.43,
+        "current_global_usage": 0.01,
         "first_partial_version": null,
         "first_full_version": null,
         "stats": {
@@ -648,6 +648,7 @@
           "27.1": "n",
           "27.2": "n",
           "27.3": "n",
+          "27.4": "n",
           "TP": "n"
         }
       },
@@ -805,9 +806,9 @@
         "short_name": "iOS",
         "browser": "Safari on iOS",
         "type": "mobile",
-        "current_version": "27.2",
+        "current_version": "27.3",
         "current_status": "n",
-        "current_global_usage": 2.77,
+        "current_global_usage": 0,
         "first_partial_version": null,
         "first_full_version": null,
         "stats": {
@@ -867,7 +868,8 @@
           "26.6-26.7": "n",
           "27.0": "n",
           "27.1": "n",
-          "27.2": "n"
+          "27.2": "n",
+          "27.3": "n"
         }
       },
       {
@@ -1099,6 +1101,6 @@
   },
   "source": {
     "repository": "https://github.com/Fyrd/caniuse.git",
-    "commit": "e334e98be628db1dff8150324677cdef7c9396f4"
+    "commit": "e074acf653c4a8a3c3280551a83fa9c2d9d1535c"
   }
 }
