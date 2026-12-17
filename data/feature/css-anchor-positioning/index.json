@@ -58,41 +58,125 @@
   "parent": null,
   "chrome_id": "5124922471874560",
   "usage": {
-    "fully_supported": 5.55,
-    "partially_supported": 82.4
+    "fully_supported": 64.34,
+    "partially_supported": 23.61
   },
   "latest_event": {
     "type": "support",
-    "date": "2025-12-02T22:08:47-08:00",
-    "summary": "Update css-anchor-positioning.json (#7428)",
+    "date": "2026-12-16T23:00:57-08:00",
+    "summary": "`css-anchor-positioning`: reconcile notes and support with Baseline (#7626)",
     "commit": {
-      "sha": "1ec14a9a74c03eb38e4a371d48283e339eefe2dc",
-      "url": "https://github.com/Fyrd/caniuse/commit/1ec14a9a74c03eb38e4a371d48283e339eefe2dc"
+      "sha": "0ecc777eaed0e3b627cbd58201a4ebdbf3b715b2",
+      "url": "https://github.com/Fyrd/caniuse/commit/0ecc777eaed0e3b627cbd58201a4ebdbf3b715b2"
     },
-    "improved_count": 2,
+    "improved_count": 16,
     "changes": [
       {
-        "browser": "firefox",
-        "version": "147",
-        "from": "n d #2",
+        "browser": "edge",
+        "version": "157",
+        "from": "a #5",
+        "to": "y"
+      },
+      {
+        "browser": "edge",
+        "version": "158",
+        "from": "a #5",
+        "to": "y"
+      },
+      {
+        "browser": "edge",
+        "version": "159",
+        "from": "a #5",
         "to": "y"
       },
       {
         "browser": "firefox",
-        "version": "148",
-        "from": "n d #2",
+        "version": "162",
+        "from": "a #4 #5",
+        "to": "y #4"
+      },
+      {
+        "browser": "firefox",
+        "version": "163",
+        "from": "a #4 #5",
+        "to": "y #4"
+      },
+      {
+        "browser": "firefox",
+        "version": "164",
+        "from": "a #4 #5",
+        "to": "y #4"
+      },
+      {
+        "browser": "firefox",
+        "version": "165",
+        "from": "a #4 #5",
+        "to": "y #4"
+      },
+      {
+        "browser": "chrome",
+        "version": "157",
+        "from": "a #5",
         "to": "y"
+      },
+      {
+        "browser": "chrome",
+        "version": "158",
+        "from": "a #5",
+        "to": "y"
+      },
+      {
+        "browser": "chrome",
+        "version": "159",
+        "from": "a #5",
+        "to": "y"
+      },
+      {
+        "browser": "chrome",
+        "version": "160",
+        "from": "a #5",
+        "to": "y"
+      },
+      {
+        "browser": "chrome",
+        "version": "161",
+        "from": "a #5",
+        "to": "y"
+      },
+      {
+        "browser": "chrome",
+        "version": "162",
+        "from": "a #5",
+        "to": "y"
+      },
+      {
+        "browser": "android",
+        "version": "159",
+        "from": "a #5",
+        "to": "y"
+      },
+      {
+        "browser": "and_chr",
+        "version": "159",
+        "from": "a #5",
+        "to": "y"
+      },
+      {
+        "browser": "and_ff",
+        "version": "162",
+        "from": "a #4 #5",
+        "to": "y #4"
       }
     ]
   },
   "hot": {
-    "rank": 478,
-    "score": 44.1,
+    "rank": 6,
+    "score": 92.7,
     "signals": {
-      "coverage_score": 15.14,
+      "coverage_score": 35.71,
       "breadth_score": 25,
-      "freshness_score": 0,
-      "momentum_score": 3.96,
+      "freshness_score": 23.99,
+      "momentum_score": 8,
       "added_score": 0,
       "current_supported_browsers": 10
     }
@@ -127,10 +211,10 @@
         "browser": "Edge",
         "type": "desktop",
         "current_version": "159",
-        "current_status": "a #5",
+        "current_status": "y",
         "current_global_usage": 0,
         "first_partial_version": "125",
-        "first_full_version": null,
+        "first_full_version": "157",
         "stats": {
           "12": "n",
           "13": "n",
@@ -216,9 +300,9 @@
           "154": "a #5",
           "155": "a #5",
           "156": "a #5",
-          "157": "a #5",
-          "158": "a #5",
-          "159": "a #5"
+          "157": "y",
+          "158": "y",
+          "159": "y"
         }
       },
       {
@@ -228,10 +312,10 @@
         "browser": "Firefox",
         "type": "desktop",
         "current_version": "162",
-        "current_status": "a #4 #5",
+        "current_status": "y #4",
         "current_global_usage": 0,
         "first_partial_version": "147",
-        "first_full_version": null,
+        "first_full_version": "162",
         "stats": {
           "2": "n",
           "3": "n",
@@ -393,10 +477,10 @@
           "159": "a #4 #5",
           "160": "a #4 #5",
           "161": "a #4 #5",
-          "162": "a #4 #5",
-          "163": "a #4 #5",
-          "164": "a #4 #5",
-          "165": "a #4 #5",
+          "162": "y #4",
+          "163": "y #4",
+          "164": "y #4",
+          "165": "y #4",
           "3.5": "n",
           "3.6": "n"
         }
@@ -408,10 +492,10 @@
         "browser": "Chrome",
         "type": "desktop",
         "current_version": "159",
-        "current_status": "a #5",
+        "current_status": "y",
         "current_global_usage": 0.05,
         "first_partial_version": "125",
-        "first_full_version": null,
+        "first_full_version": "157",
         "stats": {
           "4": "n",
           "5": "n",
@@ -565,12 +649,12 @@
           "154": "a #5",
           "155": "a #5",
           "156": "a #5",
-          "157": "a #5",
-          "158": "a #5",
-          "159": "a #5",
-          "160": "a #5",
-          "161": "a #5",
-          "162": "a #5"
+          "157": "y",
+          "158": "y",
+          "159": "y",
+          "160": "y",
+          "161": "y",
+          "162": "y"
         }
       },
       {
@@ -655,7 +739,7 @@
         "browser": "Opera",
         "type": "desktop",
         "current_version": "142",
-        "current_status": "a #3 #5",
+        "current_status": "a",
         "current_global_usage": 0,
         "first_partial_version": "111",
         "first_full_version": null,
@@ -779,13 +863,13 @@
           "133": "a #3 #5",
           "134": "a #3 #5",
           "135": "a #3 #5",
-          "136": "a #3 #5",
-          "137": "a #3 #5",
-          "138": "a #3 #5",
-          "139": "a #3 #5",
-          "140": "a #3 #5",
-          "141": "a #3 #5",
-          "142": "a #3 #5",
+          "136": "a #5",
+          "137": "a #5",
+          "138": "a #5",
+          "139": "a #5",
+          "140": "a",
+          "141": "a",
+          "142": "a",
           "9.5-9.6": "n",
           "10.0-10.1": "n",
           "10.5": "n",
@@ -890,14 +974,14 @@
         "browser": "Android Browser",
         "type": "mobile",
         "current_version": "159",
-        "current_status": "a #5",
+        "current_status": "y",
         "current_global_usage": 0.02,
         "first_partial_version": "159",
-        "first_full_version": null,
+        "first_full_version": "159",
         "stats": {
           "3": "n",
           "4": "n",
-          "159": "a #5",
+          "159": "y",
           "2.1": "n",
           "2.2": "n",
           "2.3": "n",
@@ -951,12 +1035,12 @@
         "browser": "Chrome for Android",
         "type": "mobile",
         "current_version": "159",
-        "current_status": "a #5",
+        "current_status": "y",
         "current_global_usage": 45.27,
         "first_partial_version": "159",
-        "first_full_version": null,
+        "first_full_version": "159",
         "stats": {
-          "159": "a #5"
+          "159": "y"
         }
       },
       {
@@ -966,12 +1050,12 @@
         "browser": "Firefox for Android",
         "type": "mobile",
         "current_version": "162",
-        "current_status": "a #4 #5",
+        "current_status": "y #4",
         "current_global_usage": 0.37,
         "first_partial_version": "162",
-        "first_full_version": null,
+        "first_full_version": "162",
         "stats": {
-          "162": "a #4 #5"
+          "162": "y #4"
         }
       },
       {
@@ -1097,6 +1181,6 @@
   },
   "source": {
     "repository": "https://github.com/Fyrd/caniuse.git",
-    "commit": "e074acf653c4a8a3c3280551a83fa9c2d9d1535c"
+    "commit": "096e0595f07d74a6f646c5ec6131e1cfa3e7df07"
   }
 }

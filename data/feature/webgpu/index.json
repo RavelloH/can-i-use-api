@@ -45,38 +45,15 @@
     "fully_supported": 86.74,
     "partially_supported": 3.25
   },
-  "latest_event": {
-    "type": "support",
-    "date": "2025-06-19T18:55:25-07:00",
-    "summary": "Firefox 141 ships WebGPU on Windows (#7338)",
-    "commit": {
-      "sha": "1d7ba925cde013103e28f530ba9d2ce88a68b749",
-      "url": "https://github.com/Fyrd/caniuse/commit/1d7ba925cde013103e28f530ba9d2ce88a68b749"
-    },
-    "improved_count": 2,
-    "changes": [
-      {
-        "browser": "firefox",
-        "version": "141",
-        "from": "n d #1",
-        "to": "a d #1 #6"
-      },
-      {
-        "browser": "firefox",
-        "version": "142",
-        "from": "n d #1",
-        "to": "a d #1 #6"
-      }
-    ]
-  },
+  "latest_event": null,
   "hot": {
-    "rank": 411,
-    "score": 67.82,
+    "rank": 438,
+    "score": 63.86,
     "signals": {
       "coverage_score": 43.86,
       "breadth_score": 20,
       "freshness_score": 0,
-      "momentum_score": 3.96,
+      "momentum_score": 0,
       "added_score": 0,
       "current_supported_browsers": 8
     }
@@ -1081,6 +1058,6 @@
   },
   "source": {
     "repository": "https://github.com/Fyrd/caniuse.git",
-    "commit": "e074acf653c4a8a3c3280551a83fa9c2d9d1535c"
+    "commit": "096e0595f07d74a6f646c5ec6131e1cfa3e7df07"
   }
 }

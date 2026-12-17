@@ -1,5 +1,95 @@
 [
   {
+    "id": "css-anchor-positioning",
+    "title": "CSS Anchor Positioning",
+    "type": "support",
+    "date": "2026-12-16T23:00:57-08:00",
+    "summary": "`css-anchor-positioning`: reconcile notes and support with Baseline (#7626)",
+    "usage": {
+      "fully_supported": 64.34,
+      "partially_supported": 23.61
+    },
+    "commit": {
+      "sha": "0ecc777eaed0e3b627cbd58201a4ebdbf3b715b2",
+      "url": "https://github.com/Fyrd/caniuse/commit/0ecc777eaed0e3b627cbd58201a4ebdbf3b715b2"
+    },
+    "improved_count": 16,
+    "changes": [
+      {
+        "browser": "edge",
+        "version": "157",
+        "from": "a #5",
+        "to": "y"
+      },
+      {
+        "browser": "edge",
+        "version": "158",
+        "from": "a #5",
+        "to": "y"
+      },
+      {
+        "browser": "edge",
+        "version": "159",
+        "from": "a #5",
+        "to": "y"
+      },
+      {
+        "browser": "firefox",
+        "version": "162",
+        "from": "a #4 #5",
+        "to": "y #4"
+      },
+      {
+        "browser": "firefox",
+        "version": "163",
+        "from": "a #4 #5",
+        "to": "y #4"
+      },
+      {
+        "browser": "firefox",
+        "version": "164",
+        "from": "a #4 #5",
+        "to": "y #4"
+      },
+      {
+        "browser": "firefox",
+        "version": "165",
+        "from": "a #4 #5",
+        "to": "y #4"
+      },
+      {
+        "browser": "chrome",
+        "version": "157",
+        "from": "a #5",
+        "to": "y"
+      },
+      {
+        "browser": "chrome",
+        "version": "158",
+        "from": "a #5",
+        "to": "y"
+      },
+      {
+        "browser": "chrome",
+        "version": "159",
+        "from": "a #5",
+        "to": "y"
+      },
+      {
+        "browser": "chrome",
+        "version": "160",
+        "from": "a #5",
+        "to": "y"
+      },
+      {
+        "browser": "chrome",
+        "version": "161",
+        "from": "a #5",
+        "to": "y"
+      }
+    ]
+  },
+  {
     "id": "cross-document-view-transitions",
     "title": "View Transitions (cross-document)",
     "type": "support",
@@ -924,36 +1014,6 @@
     ]
   },
   {
-    "id": "css-anchor-positioning",
-    "title": "CSS Anchor Positioning",
-    "type": "support",
-    "date": "2025-12-02T22:08:47-08:00",
-    "summary": "Update css-anchor-positioning.json (#7428)",
-    "usage": {
-      "fully_supported": 5.55,
-      "partially_supported": 82.4
-    },
-    "commit": {
-      "sha": "1ec14a9a74c03eb38e4a371d48283e339eefe2dc",
-      "url": "https://github.com/Fyrd/caniuse/commit/1ec14a9a74c03eb38e4a371d48283e339eefe2dc"
-    },
-    "improved_count": 2,
-    "changes": [
-      {
-        "browser": "firefox",
-        "version": "147",
-        "from": "n d #2",
-        "to": "y"
-      },
-      {
-        "browser": "firefox",
-        "version": "148",
-        "from": "n d #2",
-        "to": "y"
-      }
-    ]
-  },
-  {
     "id": "link-rel-dns-prefetch",
     "title": "Resource Hints: dns-prefetch",
     "type": "support",
@@ -1238,36 +1298,6 @@
         "version": "109",
         "from": "a #7",
         "to": "y #7"
-      }
-    ]
-  },
-  {
-    "id": "webgpu",
-    "title": "WebGPU",
-    "type": "support",
-    "date": "2025-06-19T18:55:25-07:00",
-    "summary": "Firefox 141 ships WebGPU on Windows (#7338)",
-    "usage": {
-      "fully_supported": 86.74,
-      "partially_supported": 3.25
-    },
-    "commit": {
-      "sha": "1d7ba925cde013103e28f530ba9d2ce88a68b749",
-      "url": "https://github.com/Fyrd/caniuse/commit/1d7ba925cde013103e28f530ba9d2ce88a68b749"
-    },
-    "improved_count": 2,
-    "changes": [
-      {
-        "browser": "firefox",
-        "version": "141",
-        "from": "n d #1",
-        "to": "a d #1 #6"
-      },
-      {
-        "browser": "firefox",
-        "version": "142",
-        "from": "n d #1",
-        "to": "a d #1 #6"
       }
     ]
   }

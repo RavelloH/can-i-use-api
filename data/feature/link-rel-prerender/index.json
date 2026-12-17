@@ -35,7 +35,7 @@
   },
   "latest_event": null,
   "hot": {
-    "rank": 464,
+    "rank": 465,
     "score": 52.02,
     "signals": {
       "coverage_score": 39.52,
@@ -1046,6 +1046,6 @@
   },
   "source": {
     "repository": "https://github.com/Fyrd/caniuse.git",
-    "commit": "e074acf653c4a8a3c3280551a83fa9c2d9d1535c"
+    "commit": "096e0595f07d74a6f646c5ec6131e1cfa3e7df07"
   }
 }
