@@ -76,11 +76,11 @@
   },
   "hot": {
     "rank": 432,
-    "score": 65.66,
+    "score": 65.59,
     "signals": {
       "coverage_score": 38.31,
       "breadth_score": 12.5,
-      "freshness_score": 9.85,
+      "freshness_score": 9.78,
       "momentum_score": 5,
       "added_score": 0,
       "current_supported_browsers": 5
